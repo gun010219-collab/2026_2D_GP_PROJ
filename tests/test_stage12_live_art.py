@@ -213,7 +213,7 @@ class Stage12LiveArtTests(unittest.TestCase):
             with patch.dict(os.environ,CHECKMATE_STAGE12_ART='1',CHECKMATE_STAGE11_ART=stage11_enabled),patch.object(common.Stage5ArtRenderer,'draw'):
                 for _ in range(5):self.assertTrue(p.draw(g,{}))
                 self.assertEqual(c.load_image.call_count,8);g.advance(3600)
-                self.assertEqual((g.state.value,g.end_tick),('GAME_OVER',471))
+                self.assertEqual((g.state.value,g.end_tick),('GAME_OVER',394))
                 g,_=f.restart(main._new_stage_game)
                 self.assertEqual((g.stage_number,g.player.health.current_hp,len(f.run.receipts)),(11,3,0))
                 self.assertEqual(p.draw(g,{}),stage11_enabled=='1');p.close();p.close()

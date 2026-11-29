@@ -18,8 +18,10 @@ from stage11_art_renderer import Stage11ArtRenderer
 from tools.stage11_play import session
 from tools.stage5_art_preview import Scene, snapshot, open_preview, capture_png
 from upgrade_renderer import UpgradeRenderer
+from tests.balance_driver import historical_recovery
 
 
+@historical_recovery()
 def capture(out):
     from pico2d import pico2d as c
     out = Path(out); out.mkdir(parents=True, exist_ok=True)

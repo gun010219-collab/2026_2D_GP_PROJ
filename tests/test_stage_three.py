@@ -14,6 +14,9 @@ from tests.test_stage_transition import (N, R, UP, LEFT, CTRL, ALT, F11, ESC,
 
 
 RIGHT, DOWN = 1073741903, 1073741905
+# A 36-tick warning and two 61-tick recoveries place the third release here.
+THIRD_KNIGHT_WINDUP = 242
+THIRD_KNIGHT_HIT = 278
 
 
 def play_to(end, *, inputs=None, samples=(), observe=None, factory=None):
@@ -244,61 +247,67 @@ class StageThreeMainCombatTests(unittest.TestCase):
             cells = [game.player.position] + [e.position for e in game.encounter.enemies if e.active]
             self.assertEqual(len(cells), len(set(cells)))
             observed[tick] = (k.position, game.player.health.current_hp, k.current_attack)
-        created, _, _, _, _, _ = play_to(300, samples=(48, 83, 84, 192, 264, 299), observe=record)
+        created, _, _, _, _, _ = play_to(THIRD_KNIGHT_HIT,
+            samples=(48, 83, 84, 181, THIRD_KNIGHT_WINDUP, THIRD_KNIGHT_HIT - 1), observe=record)
         self.assertEqual(observed[48][2].target_cells, ((5, 5),))
         self.assertEqual(observed[48][2].hit_tick - observed[48][2].start_tick, 36)
         self.assertEqual(observed[83][0], (3, 6))
         self.assertEqual(observed[84][0], (5, 5))
-        self.assertEqual(observed[192][0], (6, 3))
-        self.assertEqual(observed[264][2].target_cells, ((5, 1),))
-        self.assertEqual(observed[299][:2], ((6, 3), 3))
-        self.assertEqual(observed[300][:2], ((6, 3), 2))
-        self.assertEqual(created[-1].player.health.last_damage_tick, 300)
+        self.assertEqual(observed[181][0], (6, 3))
+        self.assertEqual(observed[THIRD_KNIGHT_WINDUP][2].target_cells, ((5, 1),))
+        self.assertEqual(observed[THIRD_KNIGHT_HIT - 1][:2], ((6, 3), 3))
+        self.assertEqual(observed[THIRD_KNIGHT_HIT][:2], ((6, 3), 2))
+        self.assertEqual(created[-1].player.health.last_damage_tick, THIRD_KNIGHT_HIT)
 
     def test_evade_in_main_keeps_hp_and_lands_at_frozen_target(self):
-        created, _, _, _, _, _ = play_to(300, inputs={299: [key(UP)]})
+        created, _, _, _, _, _ = play_to(THIRD_KNIGHT_HIT, inputs={THIRD_KNIGHT_HIT - 1: [key(UP)]})
         game = created[-1]
         self.assertEqual((game.player.position, game.player.health.current_hp), ((5, 2), 3))
         self.assertEqual(game.encounter.enemies[0].position, (5, 1))
         self.assertEqual(game.combat.pending_attack_bonus, 0)
 
     def test_player_entry_into_warned_landing_does_not_cancel(self):
-        created, _, _, _, _, _ = play_to(300, inputs={250: [key(UP), key(UP, False)], 299: [key(DOWN)]})
+        created, _, _, _, _, _ = play_to(THIRD_KNIGHT_HIT, inputs={
+            228: [key(UP), key(UP, False)], THIRD_KNIGHT_HIT - 1: [key(DOWN)]})
         game = created[-1]
         self.assertEqual((game.player.position, game.player.health.current_hp), ((5, 1), 2))
         self.assertEqual(game.encounter.enemies[0].position, (6, 3))
 
     def test_main_normal_parry_has_no_perfect_reward(self):
-        created, _, _, _, _, _ = play_to(300, inputs={282: [key(ALT)]})
+        created, _, _, _, _, _ = play_to(THIRD_KNIGHT_HIT, inputs={THIRD_KNIGHT_HIT - 18: [key(ALT)]})
         game = created[-1]
         self.assertEqual(game.resolver.last_parry_result.status, 'normal')
         self.assertEqual((game.player.health.current_hp, game.combat.pending_attack_bonus), (3, 0))
         self.assertEqual((game.encounter.enemies[0].position, game.encounter.enemies[0].state),
                          ((6, 3), 'recovering'))
 
-    def test_main_perfect_stun_ends_at_360_and_resets_attack_cooldown(self):
+    def test_main_perfect_stun_ends_after_60_ticks_and_resets_attack_cooldown(self):
         seen = {}
+        recovery = THIRD_KNIGHT_HIT + 60
         def record(game, tick):
-            if tick in (300, 359, 360):
+            if tick in (THIRD_KNIGHT_HIT, recovery - 1, recovery):
                 seen[tick] = (game.encounter.enemies[0].state, game.encounter.enemies[0].position,
                               game.encounter.enemies[0].current_attack)
-        created, _, _, _, _, _ = play_to(360, inputs={280: [key(CTRL)], 293: [key(ALT)]},
-                                        samples=(300, 359), observe=record)
+        created, _, _, _, _, _ = play_to(recovery,
+            inputs={THIRD_KNIGHT_HIT - 20: [key(CTRL)], THIRD_KNIGHT_HIT - 7: [key(ALT)]},
+            samples=(THIRD_KNIGHT_HIT, recovery - 1), observe=record)
         game = created[-1]
         self.assertEqual(game.resolver.last_parry_result.status, 'perfect')
         self.assertEqual((game.player.health.current_hp, game.combat.pending_attack_bonus), (3, 2))
-        self.assertEqual(game.combat.next_attack_tick, 300)
-        self.assertEqual(seen[300][:2], ('stunned', (6, 3)))
-        self.assertEqual(seen[359][0], 'stunned')
-        self.assertEqual(seen[360][2].start_tick, 360)
+        self.assertEqual(game.combat.next_attack_tick, THIRD_KNIGHT_HIT)
+        self.assertEqual(seen[THIRD_KNIGHT_HIT][:2], ('stunned', (6, 3)))
+        self.assertEqual(seen[recovery - 1][0], 'stunned')
+        self.assertEqual(seen[recovery][2].start_tick, recovery)
         self.assertTrue(all(e.state != 'stunned' for e in game.encounter.enemies[1:]))
 
     def test_main_perfect_next_space_deals_three_and_cancels_knight_once(self):
         def weaken_counter(game,tick):
-            if tick==264:game.encounter.enemies[0].health.apply_damage(game.encounter.enemies[0].health.current_hp-3,tick=tick)
-        created, _, _, _, _, _ = play_to(325, samples=(264,), observe=weaken_counter, inputs={293: [key(ALT)],
-            301: [key(UP), key(UP, False)], 313: [key(RIGHT), key(RIGHT, False)],
-            325: [key(UP), key(CTRL)]})
+            if tick == THIRD_KNIGHT_WINDUP:
+                knight = game.encounter.enemies[0]
+                knight.health.apply_damage(knight.health.current_hp - 3, tick=tick)
+        created, _, _, _, _, _ = play_to(303, samples=(THIRD_KNIGHT_WINDUP,), observe=weaken_counter, inputs={
+            THIRD_KNIGHT_HIT - 7: [key(ALT)], 279: [key(UP), key(UP, False)],
+            291: [key(RIGHT), key(RIGHT, False)], 303: [key(UP), key(CTRL)]})
         game = created[-1]
         self.assertEqual(game.encounter.enemies[0].health.current_hp, 0)
         self.assertFalse(game.encounter.enemies[0].active)
@@ -308,40 +317,40 @@ class StageThreeMainCombatTests(unittest.TestCase):
     def test_space_kill_on_hit_tick_cancels_before_knight_damage(self):
         events = []
         def weaken(game, tick):
-            if tick == 264:
+            if tick == THIRD_KNIGHT_WINDUP:
                 events.append(game.encounter.enemies[0].current_attack)
                 game.encounter.enemies[0].health.apply_damage(game.encounter.enemies[0].health.current_hp-1, tick=tick)
-        created, _, _, _, _, _ = play_to(300, inputs={265: [key(UP), key(UP, False)],
-            277: [key(RIGHT), key(RIGHT, False)], 300: [key(UP), key(CTRL)]},
-            samples=(264,), observe=weaken)
+        created, _, _, _, _, _ = play_to(THIRD_KNIGHT_HIT, inputs={243: [key(UP), key(UP, False)],
+            255: [key(RIGHT), key(RIGHT, False)], THIRD_KNIGHT_HIT: [key(UP), key(CTRL)]},
+            samples=(THIRD_KNIGHT_WINDUP,), observe=weaken)
         game = created[-1]
         self.assertFalse(game.encounter.enemies[0].active)
         self.assertEqual(game.encounter.ledger.state(events[0]), 'cancelled')
         self.assertEqual(game.player.health.current_hp, 3)
 
-    def test_other_enemy_entry_cancels_at_265_and_recovers_until_337(self):
+    def test_other_enemy_entry_cancels_at_265_and_recovers_until_326(self):
         seen, events = {}, []
         def obstruct(game, tick):
             knight = game.encounter.enemies[0]
             if tick == 264:
                 events.append(knight.current_attack)
                 game.encounter.enemies[1].col, game.encounter.enemies[1].row = 5, 1
-            if tick in (265, 336, 337):
+            if tick in (265, 325, 326):
                 seen[tick] = (knight.state, knight.next_action_tick, knight.current_attack)
-        created, _, _, _, _, _ = play_to(337, inputs={250: [key(UP)]},
-                                        samples=(264, 265, 336), observe=obstruct)
+        created, _, _, _, _, _ = play_to(326, inputs={250: [key(UP)]},
+                                        samples=(264, 265, 325), observe=obstruct)
         game = created[-1]
         self.assertEqual(game.encounter.ledger.state(events[0]), 'cancelled')
-        self.assertEqual(seen[265][:2], ('recovering', 337))
-        self.assertEqual(seen[336][0], 'recovering')
-        self.assertEqual(seen[337][2].start_tick, 337)
+        self.assertEqual(seen[265][:2], ('recovering', 326))
+        self.assertEqual(seen[325][0], 'recovering')
+        self.assertEqual(seen[326][2].start_tick, 326)
         self.assertEqual(game.player.health.current_hp, 3)
 
     def test_actual_death_freezes_main_and_r_retries_chapter_start(self):
-        created, snapshots, _, _, _, _ = play_to(540, inputs={532: [key(R)]}, samples=(516, 524))
+        created, snapshots, _, _, _, _ = play_to(540, inputs={532: [key(R)]}, samples=(472, 524))
         dead, fresh = created
         self.assertEqual((dead.state, dead.combat.tick, dead.player.health.current_hp),
-                         (GameState.GAME_OVER, 516, 0))
+                         (GameState.GAME_OVER, 472, 0))
         self.assertEqual(fresh.stage_number, 1)
         self.assertEqual(next(s['tick'] for s in snapshots if s['stage'] == 1), 0)
 

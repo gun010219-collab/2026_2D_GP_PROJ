@@ -142,7 +142,7 @@ class StageNineteenTests(unittest.TestCase):
         self.assertEqual(set(be.target_cells),{(x,y) for x in range(10) for y in range(10) if (x+y)%2==0})
         self.assertEqual(laser.target_cells,queen_ray_targets(origin))
         g.advance(laser.hit_tick-g.combat.tick);self.assertEqual(g.player.health.current_hp,2)
-        self.assertIsNone(g.resolver.resolve_enemy_attack(laser));self.assertEqual(q.next_action_tick,301)
+        self.assertIsNone(g.resolver.resolve_enemy_attack(laser));self.assertEqual(q.next_action_tick,296)
 
     def test_knight_death_cancels_only_owned_plan(self):
         for index,other in ((1,2),(2,1)):

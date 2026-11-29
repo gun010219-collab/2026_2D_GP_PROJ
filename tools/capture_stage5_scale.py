@@ -14,6 +14,10 @@ from tools.stage5_art_preview import open_preview,capture_png,snapshot,Scene
 from game_renderer import GameFlowRenderer
 
 
+from tests.balance_driver import historical_recovery
+
+
+@historical_recovery()
 def capture(out):
     from pico2d import pico2d as c
     renderer=None

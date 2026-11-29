@@ -10,7 +10,7 @@ from config import (
     WINDOW_HEIGHT, WINDOW_TITLE, WINDOW_WIDTH,
 )
 from renderer import BoardRenderer
-from combat_balance import profile_for
+from combat_balance import profile_for, recovery_reductions
 from display_settings import DisplaySettings, logical_mouse_to_canvas
 from settings_menu import SettingsMenu
 from settings_renderer import SettingsRenderer
@@ -73,7 +73,8 @@ def _new_stage_game(stage_number, *, stats=None, initial_hp=None):
     combat, parry = Combat(), Parry()
     encounter = EnemyEncounter(create_stage_enemies(definition, profile=profile_for(definition.chapter)), start_tick=combat.tick,
                                combat_session_id=combat.combat_session_id,
-                               stage_instance_id=combat.stage_instance_id, boss=definition.boss)
+                               stage_instance_id=combat.stage_instance_id, boss=definition.boss,
+                               recovery_reduction=recovery_reductions(definition.chapter, stage=stage_number))
     resolver = CombatResolver(player, combat, encounter, parry=parry, player_damage=stats.attack_damage)
     return StageGame(player, combat, encounter, parry, resolver,
                      stage_number=definition.number, chapter=definition.chapter, boss=definition.boss)

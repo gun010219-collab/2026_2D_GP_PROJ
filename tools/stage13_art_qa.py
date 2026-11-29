@@ -21,8 +21,10 @@ from tools.stage12_play import session as twelve
 from tools.stage13_play import session as thirteen
 from queen_behavior import queen_ray_targets
 from tools.stage5_art_preview import open_preview
+from tests.balance_driver import historical_recovery
 
 
+@historical_recovery()
 def run(driver):
     from pico2d import pico2d as c
     import sdl2 as s

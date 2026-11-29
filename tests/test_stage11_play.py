@@ -70,7 +70,7 @@ class Stage11PlayTests(unittest.TestCase):
         g, flow = session()
         old_run = flow.run
         g.advance(3600)
-        self.assertEqual((g.state, g.end_tick), (GameState.GAME_OVER, 435))
+        self.assertEqual((g.state, g.end_tick), (GameState.GAME_OVER, 358))
         fresh, _ = flow.restart(main._new_stage_game)
         self.assertTrue(old_run.retired)
         self.assertIsNot(flow.run, old_run)

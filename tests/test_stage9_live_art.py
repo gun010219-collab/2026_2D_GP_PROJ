@@ -131,7 +131,7 @@ class Stage9LiveArtTests(unittest.TestCase):
             g, _ = session(); g.advance(149)
             g.resolver.register_parry(g.parry.request(g.combat.tick))  # Real Bishop perfect.
             g.advance(136); event = g.encounter.enemies[1].current_attack
-            self.assertEqual(event.hit_tick, 320)
+            self.assertEqual(event.hit_tick, 305)
             g.advance(event.hit_tick - delta - g.combat.tick)
             g.resolver.register_parry(g.parry.request(g.combat.tick))
             self.assertEqual(royal.cue_kind(g), 'parry_window')

@@ -21,12 +21,18 @@ from tests.test_hp_carryover import fight
 from tools.action_pacing_experiment import observe, summarize
 
 
-def release_campaign_rows():
-    """Expected live release rows with approved upgrade inheritance."""
+def r7b2_release_campaign_rows():
+    """Expected release rows with R7-C3 growth and R7-B2 recovery."""
     baseline = json.loads((ROOT/'artifacts/combat_vfx_r4/manifest.json').read_text())['campaign']
-    growth = {21: (432,3,4), 22: (423,4,5), 23: (435,5,6), 24: (533,4,6), 25: (606,4,6)}
-    return [[stage,result,*growth.get(stage,(ticks,hp,max_hp))]
+    recovery_ticks = {7: 360, 8: 504, 10: 421, 19: 461, 20: 645}
+    growth = {21: (432,3,4), 22: (423,4,5), 23: (426,5,6), 24: (533,4,6), 25: (606,4,6)}
+    return [[stage,result,*growth.get(stage,(recovery_ticks.get(stage,ticks),hp,max_hp))]
             for stage,result,ticks,hp,max_hp in baseline]
+
+
+def release_campaign_rows():
+    """R7-B4 reproduces the R7-B2 release route's exact results."""
+    return r7b2_release_campaign_rows()
 
 
 def choice(style, stage, index):

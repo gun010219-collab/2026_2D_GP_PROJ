@@ -266,8 +266,8 @@ class StageTwentyFiveTests(unittest.TestCase):
     def test_actual_chapter5_chain_final_and_low_hp_failure(self):
         from tests.test_hp_carryover import fight
         for style,entry,expected in (
-            ('attack',15,[(432,2,3),(423,3,4),(435,4,5),(522,5,6),(638,4,6)]),
-            ('balanced',8,[(651,2,3),(684,1,3),(687,2,4),(677,1,4),(136,0,4)])):
+            ('attack',15,[(432,2,3),(423,3,4),(426,4,5),(522,5,6),(638,4,6)]),
+            ('balanced',8,[(589,2,3),(676,1,3),(715,2,4),(677,1,4),(136,0,4)])):
             r=ChapterRun(5,entry_attack_level=entry)
             f=StageProgression(main._new_stage_game(21,stats=r.stats),r)
             for i,(tick,hp,max_hp) in enumerate(expected):

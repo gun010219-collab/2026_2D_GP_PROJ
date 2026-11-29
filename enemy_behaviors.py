@@ -25,27 +25,34 @@ PAWN_MOVE_STEPS = ((0, 1), (0, -1), (-1, 0), (1, 0))
 
 
 class EnemyEncounter:
-    def __init__(self, enemies, start_tick=0, combat_session_id=None, stage_instance_id=None, *, boss=False):
+    def __init__(self, enemies, start_tick=0, combat_session_id=None, stage_instance_id=None, *,
+                 boss=False, recovery_reduction=None):
         self._validate_tick(start_tick)
         self.enemies = tuple(enemies)
         if any(not isinstance(e, Enemy) or e.kind not in ('pawn', 'rook', 'knight', 'bishop', 'king', 'queen') for e in self.enemies):
             raise ValueError('Encounter supports live Pawn/Rook/Knight/Bishop/Queen/King instances only')
         self.ledger = EnemyAttackLedger(combat_session_id, stage_instance_id)
+        reductions = {} if recovery_reduction is None else recovery_reduction
+
+        def recovery(seconds, kind):
+            return _duration_ticks(seconds) - reductions.get(kind, 0)
+
         self.move_ticks = _duration_ticks(PAWN_MOVE_INTERVAL_SECONDS)
         self.telegraph_ticks = _duration_ticks(PAWN_TELEGRAPH_SECONDS)
-        self.recovery_ticks = _duration_ticks(PAWN_RECOVERY_SECONDS)
+        self.recovery_ticks = recovery(PAWN_RECOVERY_SECONDS, 'pawn')
         self.rook_move_ticks = _duration_ticks(ROOK_MOVE_INTERVAL_SECONDS)
         self.rook_telegraph_ticks = _duration_ticks(ROOK_TELEGRAPH_SECONDS)
-        self.rook_recovery_ticks = _duration_ticks(ROOK_RECOVERY_SECONDS)
+        self.rook_recovery_ticks = recovery(ROOK_RECOVERY_SECONDS, 'rook')
         self.knight_telegraph_ticks = _duration_ticks(KNIGHT_TELEGRAPH_SECONDS)
-        self.knight_recovery_ticks = _duration_ticks(KNIGHT_RECOVERY_SECONDS)
+        self.knight_recovery_ticks = recovery(KNIGHT_RECOVERY_SECONDS, 'knight')
+        self.knight_retry_ticks = _duration_ticks(KNIGHT_RECOVERY_SECONDS)
         self.bishop_telegraph_ticks = _duration_ticks(BISHOP_TELEGRAPH_SECONDS)
-        self.bishop_recovery_ticks = _duration_ticks(BISHOP_RECOVERY_SECONDS)
+        self.bishop_recovery_ticks = recovery(BISHOP_RECOVERY_SECONDS, 'bishop')
         self.king_move_ticks = _duration_ticks(KING_MOVE_INTERVAL_SECONDS)
         self.king_telegraph_ticks = _duration_ticks(KING_TELEGRAPH_SECONDS)
-        self.king_recovery_ticks = _duration_ticks(KING_RECOVERY_SECONDS)
+        self.king_recovery_ticks = recovery(KING_RECOVERY_SECONDS, 'king')
         self.queen_telegraph_ticks = _duration_ticks(QUEEN_TELEGRAPH_SECONDS)
-        self.queen_recovery_ticks = _duration_ticks(QUEEN_RECOVERY_SECONDS)
+        self.queen_recovery_ticks = recovery(QUEEN_RECOVERY_SECONDS, 'queen')
         self.queen_steps = {e.entity_instance_id: 'reposition' for e in self.enemies if e.kind == 'queen'}
         self.tick = start_tick - 1
         self._movement_history = {}
@@ -278,7 +285,7 @@ class EnemyEncounter:
         if target is None:
             # No legal landing: bounded idle retry, not an invented move timer.
             enemy.state = 'waiting'
-            enemy.next_action_tick = tick + self.knight_recovery_ticks
+            enemy.next_action_tick = tick + self.knight_retry_ticks
             return
         enemy.current_attack = self.ledger.create(
             enemy.entity_instance_id, tick, tick + self.knight_telegraph_ticks, (target,), origin=enemy.position)

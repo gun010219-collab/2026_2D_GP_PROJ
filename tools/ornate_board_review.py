@@ -23,6 +23,7 @@ from display_settings import DisplaySettings,logical_mouse_to_canvas
 from settings_menu import SettingsMenu
 from settings_renderer import SettingsRenderer
 from health_renderer import HealthRenderer
+from tests.balance_driver import historical_recovery
 
 ASSETS=ROOT/'assets/ornate_board'
 CAMERA=SIZE_CAMERAS[2]
@@ -53,6 +54,7 @@ def cue_for(scene):
     return FrameCue('ready' if ready else 'quiet',ready,False)
 
 
+@historical_recovery()
 def pulse_phase(offset):
     import main
     from tools.stage5_art_preview import Scene

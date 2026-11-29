@@ -196,10 +196,10 @@ class StageFourMainCombatTests(unittest.TestCase):
             self.assertEqual(snapshots[-1]['tick'],56)
             self.assertEqual(created[-1].encounter.enemies[0].current_attack.hit_tick,156)
 
-    def test_actual_death_freezes_at_458_and_r_returns_to_stage_one(self):
-        created,snapshots,_,_,_,_=play_four(480,inputs={480:[key(R)]},samples=(458,472))
+    def test_actual_death_freezes_at_430_and_r_returns_to_stage_one(self):
+        created,snapshots,_,_,_,_=play_four(480,inputs={480:[key(R)]},samples=(430,472))
         dead,fresh=created
-        self.assertEqual((dead.state,dead.combat.tick,dead.player.health.current_hp),(GameState.GAME_OVER,458,0))
+        self.assertEqual((dead.state,dead.combat.tick,dead.player.health.current_hp),(GameState.GAME_OVER,430,0))
         self.assertEqual((fresh.stage_number,fresh.combat.tick,fresh.player.health.current_hp),(1,0,3))
 
     def test_final_bishop_space_kill_clears_four_and_r_replays_same_stage(self):
@@ -244,7 +244,7 @@ class StageFourMainCombatTests(unittest.TestCase):
                 g.advance(1)
             traces.append(rows)
         self.assertEqual(traces[0],traces[1])
-        self.assertEqual(traces[0][-1][0],458)
+        self.assertEqual(traces[0][-1][0],430)
 
 
 class StageFourRendererTests(unittest.TestCase):

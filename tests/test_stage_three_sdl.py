@@ -77,9 +77,9 @@ class StageThreeSDLTests(unittest.TestCase):
                 if frames[0] in (0,2):
                     push(s.SDL_KEYUP,s.SDLK_1)
                     push(s.SDL_KEYDOWN,s.SDLK_1)
-                elif frames[0] == 39:
+                elif frames[0] == 36:
                     push(s.SDL_KEYDOWN,s.SDLK_LALT)
-                elif frames[0] == 41:
+                elif frames[0] == 38:
                     push(s.SDL_QUIT)
                 return real_poll()
 
@@ -97,9 +97,10 @@ class StageThreeSDLTests(unittest.TestCase):
                     assert [e.kind for e in game.encounter.enemies] == ['knight','pawn','pawn']
                     assert [e.position for e in game.encounter.enemies] == [(3,6),(1,6),(8,6)]
                     assert [e.health.current_hp for e in game.encounter.enemies] == [7,4,4]
-                if frames[0] == 40:
+                if frames[0] == 37:
                     game = stages[-1]
-                    assert game.combat.tick == 300
+                    assert game.combat.tick == 278
+                    assert game.parry.last_attempt.start_tick == 271
                     assert game.player.health.current_hp == 3
                     assert game.resolver.last_parry_result.status == 'perfect'
                     assert game.combat.pending_attack_bonus == 2
@@ -114,7 +115,7 @@ class StageThreeSDLTests(unittest.TestCase):
                             terminal.update_state()
                         GameFlowRenderer().draw(canvas,terminal)
                 real_present()
-                now[0] += (5 if frames[0] == 38 else 7 if frames[0] == 39 else 8) * FIXED_TIME_STEP
+                now[0] += (7 if frames[0] in (35, 36) else 8) * FIXED_TIME_STEP
                 frames[0] += 1
 
             def warning(renderer,target_canvas,ledger):
@@ -153,9 +154,9 @@ class StageThreeSDLTests(unittest.TestCase):
             assert 'N TO CONTINUE' not in labels and 'R TO STAGE 1' in labels
             print('PASS: native SDL N events, Stage 3 main combat/drawing and perfect parry')
         ''')
-        result = subprocess.run([sys.executable, '-c', script], cwd=Path(__file__).resolve().parents[1],
+        result = subprocess.run([sys.executable, '-X', 'utf8', '-c', script], cwd=Path(__file__).resolve().parents[1],
                                 env={**os.environ, 'SDL_VIDEODRIVER': 'dummy'},
-                                capture_output=True, text=True, timeout=30)
+                                capture_output=True, text=True, encoding='utf-8', timeout=30)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
 

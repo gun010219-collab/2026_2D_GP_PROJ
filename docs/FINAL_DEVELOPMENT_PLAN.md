@@ -16,7 +16,9 @@ R6F는 `0bb75a59ea94a70f910c737a62bfbad6e71f45c8`에 반영했다. 사용자 실
 | R7-A3E-4 / 4F | 5챕터 Pawn·Rook·Knight 공격 시트 15개 연결. 사용자 실기 최종 승인. [기술 검수와 비교](TASK5R7A3E_SPRITE_ANIMATION.md#r7-a3e-4-pawnrookknight-공격-스프라이트) |
 | R7-A3E-5~7 | Bishop·Queen·King 공격 스프라이트 사용자 실기 최종 승인. 전투 스프라이트 통합 완료. [비교와 성능](TASK5R7A3E_SPRITE_ANIMATION.md#r7-a3e-56-bishopqueenking-공격-스프라이트) |
 | R7-A4~A4B | 챕터별 일반전·보스 BGM과 메뉴·엔딩을 포함한 12곡 사용자 최종 승인. [제작과 검수](TASK5R7A4_BGM.md) |
-| R7-B | 전체 인간 캠페인과 밸런스. 사용자 의견에 따라 전체 난이도 소폭 상향 검토 |
+| R7-B / R7-B2 | Stage 1~2 입문 난이도 유지, Stage 3~25 공격 후 회복 재조정. [R7-B 기록](TASK5R7B_BALANCE.md) · [세 프로필 비교와 실기 검수](TASK5R7B2_BALANCE.md) |
+| R7-B3 | Chapter 1의 R7-B2 회복을 유지하고 Chapter 2~4를 소폭 상향, Chapter 5를 하향. [네 프로필 비교와 실기 검수](TASK5R7B3_BALANCE.md) |
+| R7-B4 | 사용자 실기 검수 6/6 최종 승인. 정식 기본 난이도를 확정하고 밸런스를 동결했다. Chapter 1~3은 R7-B3 유지, Chapter 4는 64.15회/분, Chapter 5는 R7-B2 복원. [다섯 프로필 비교와 실기 검수](TASK5R7B4_BALANCE.md) |
 | R7-C1 | 인게임 UI와 퍼펙트 패링 깜빡임 수정. 사용자 실기 8/8 최종 승인. [C1 검수](TASK5R7C1.md) |
 | R7-C2 | 입력 폴링·프레임 대기·정점 작성 최적화. Stage24·25 실측, 30분 자원 수명 검증 완료. [성능 보고서](TASK5R7C2.md) |
 | R7-C3-A | 공격·최대 HP·이동 강화 계승, 챕터 내 체력 이월, 저장 마이그레이션, 네 빌드 비교. [계약과 검증](TASK5R7C3A_GROWTH.md) |

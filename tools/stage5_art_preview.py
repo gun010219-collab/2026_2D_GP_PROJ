@@ -33,6 +33,7 @@ from player_renderer import PlayerRenderer
 from renderer import BoardRenderer
 from settings_menu import SettingsMenu
 from settings_renderer import SettingsRenderer
+from tests.balance_driver import historical_recovery
 
 SCENARIOS = ('normal', 'player_attack', 'enemy_warning', 'parry_normal', 'parry_perfect', 'pulse')
 ASSET_DIR = ROOT / 'assets/art_samples/stage5_r2'
@@ -47,6 +48,7 @@ class Scene:
     player_attack: object = None
 
 
+@historical_recovery()
 def make_scene(name):
     """Run the original Stage5 AI to a real snapshot; do not fabricate results."""
     if name not in SCENARIOS:

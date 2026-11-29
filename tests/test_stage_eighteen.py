@@ -105,7 +105,7 @@ class StageEighteenTests(unittest.TestCase):
         g.player.move('right',occupied=g.encounter.occupied_cells);g.advance(58)
         self.assertEqual(event.target_cells,snapshot);self.assertEqual(g.player.health.current_hp,3)
         g.advance();self.assertEqual(g.encounter.ledger.outcome(event),'miss')
-        self.assertEqual(q.next_action_tick,301)
+        self.assertEqual(q.next_action_tick,249)
         # The vertical beam passes both the player's former cell and other occupants.
         self.assertIn((5,0),snapshot);self.assertIn((5,1),snapshot)
 

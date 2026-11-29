@@ -92,10 +92,10 @@ class Stage13LiveArtTests(unittest.TestCase):
         self.assertEqual(event.target_cells,queen_ray_targets(q.position));self.assertNotIn(q.position,event.target_cells)
         self.assertEqual(self.render(g).warning_cells,list(event.target_cells))
         g.advance(72);self.assertNotIn(event,g.encounter.ledger.telegraphs);self.render(g)
-        g.advance(180);self.assertEqual(q.position,(5,3));self.assertIsNone(q.current_attack)
+        g.advance(128);self.assertEqual(q.position,(5,3));self.assertIsNone(q.current_attack)
         g.advance();new=q.current_attack
         self.assertNotEqual(event.key,new.key);self.assertEqual(new.target_cells,queen_ray_targets((5,3)))
-        self.assertEqual(new.hit_tick,374);self.render(g)
+        self.assertEqual(new.hit_tick,322);self.render(g)
 
     def test_projected_marks_preserve_real_target_order_and_no_origin_or_extra_cells(self):
         g,_=session();g.advance(49);r=self.renderer()
@@ -211,7 +211,7 @@ class Stage13LiveArtTests(unittest.TestCase):
             with patch.dict(os.environ,CHECKMATE_STAGE13_ART='1',CHECKMATE_STAGE11_ART=stage11_enabled),patch.object(common.Stage5ArtRenderer,'draw'):
                 for _ in range(5):self.assertTrue(p.draw(g,{}))
                 self.assertEqual(c.load_image.call_count,8);g.advance(3600)
-                self.assertEqual((g.state.value,g.end_tick),('GAME_OVER',374))
+                self.assertEqual((g.state.value,g.end_tick),('GAME_OVER',320))
                 g,_=f.restart(main._new_stage_game)
                 self.assertEqual((g.stage_number,g.player.health.current_hp,g.player.health.max_hp,len(f.run.receipts),g.resolver.player_damage),(11,3,3,0,4))
                 self.assertEqual(p.draw(g,{}),stage11_enabled=='1');p.close();p.close()
