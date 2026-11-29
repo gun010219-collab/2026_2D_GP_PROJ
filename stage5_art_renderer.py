@@ -53,11 +53,35 @@ _board_geometry = lru_cache(maxsize=128)(_polygon_data)
 _board_tile = lru_cache(maxsize=100)(CAMERA.tile)
 
 
-def polygon(c,points,color=(255,255,255,255),texture=None):
+def polygon(c,points,color=(255,255,255,255),texture=None,*,geometry=None):
     import sdl2 as s
-    vertices,indices = (_board_geometry if texture is not None else _polygon_data)(points,color)
+    if geometry is None:
+        geometry = (_board_geometry if texture is not None else _polygon_data)(points,color)
+    vertices,indices = geometry
     if s.SDL_RenderGeometry(c.renderer,texture,vertices,len(vertices),indices,len(indices)):
         raise Stage5ArtError('SDL geometry: '+s.SDL_GetError().decode())
+
+
+@lru_cache(maxsize=2)
+def _tile_batch(light):
+    import sdl2 as s
+
+    cells = [(col,row) for col in range(10) for row in range(10)
+             if is_light_tile(col,row) == light]
+    vertices = (s.SDL_Vertex*(4*len(cells)))()
+    indices = (ctypes.c_int*(6*len(cells)))()
+    for i,cell in enumerate(cells):
+        offset = 4*i
+        quad, triangles = _board_geometry(_board_tile(*cell),(255,255,255,255))
+        vertices[offset:offset+4] = quad
+        indices[6*i:6*i+6] = [offset+index for index in triangles]
+    return vertices,indices
+
+
+def draw_board_tiles(canvas, images):
+    # Tile quads share edges. Keep their original vertices, UVs and triangles.
+    for light,name in ((True,'light'),(False,'dark')):
+        polygon(canvas,(),texture=images[name].texture,geometry=_tile_batch(light))
 
 
 def outline(c,points,color):
@@ -234,8 +258,7 @@ class Stage5ArtRenderer:
             for i in range(4):
                 j=(i+1)%4;value=min(255,round(200*gain*(1.05 if i in (2,3) else .94)))
                 polygon(c,tuple(CAMERA.project(*p) for p in (a[i],a[j],b[j],b[i])),(value,value,value,255),self.images['light'].texture)
-        for col in range(10):
-            for row in range(10):polygon(c,_board_tile(col,row),texture=self.images['light' if is_light_tile(col,row) else 'dark'].texture)
+        draw_board_tiles(c,self.images)
         if self.vfx is not None:
             self.draw_movement(g)
             self.vfx.draw('ground', c, g)
