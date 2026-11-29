@@ -1,0 +1,21 @@
+Supplemental license texts
+
+SDL_image 2.8.12
+https://github.com/libsdl-org/SDL_image/blob/release-2.8.12/LICENSE.txt
+SDL_mixer 2.8.2
+https://github.com/libsdl-org/SDL_mixer/blob/release-2.8.2/LICENSE.txt
+SDL_ttf 2.24.0
+https://github.com/libsdl-org/SDL_ttf/blob/release-2.24.0/LICENSE.txt
+FreeType 2.13.2
+https://github.com/freetype/freetype/blob/VER-2-13-2/docs/FTL.TXT
+HarfBuzz 8.1.1
+https://github.com/harfbuzz/harfbuzz/blob/8.1.1/COPYING
+stb
+https://github.com/nothings/stb/blob/master/LICENSE
+GeneralUser GS
+https://github.com/mrbumpy409/GeneralUser-GS/blob/main/documentation/LICENSE.txt
+CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+https://github.com/spdx/license-list-data/blob/v3.27.0/text/CC0-1.0.txt
+OpenSSL 3.0.16
+https://github.com/openssl/openssl/blob/openssl-3.0.16/LICENSE.txt

@@ -1,0 +1,12 @@
+CHECKMATE 챕터 음악 출처
+
+GeneralUser GS 2.0.3 — S. Christian Collins
+https://github.com/mrbumpy409/GeneralUser-GS
+사용 범위는 완성된 오디오 렌더링입니다.
+
+Water, Birds — RabMusicLab, Freesound #653906, CC0 1.0
+https://freesound.org/people/RabMusicLab/sounds/653906/
+Leaves and Wind — Cinetony, Freesound #575380, CC0 1.0
+https://freesound.org/people/Cinetony/sounds/575380/
+https://creativecommons.org/publicdomain/zero/1.0/
+숲의 일반전·보스 BGM에 녹음 일부를 편집하고 섞었습니다.

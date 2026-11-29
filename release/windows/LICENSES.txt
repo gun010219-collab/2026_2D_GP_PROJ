@@ -1,0 +1,33 @@
+CHECKMATE v0.9.0 Beta · 제3자 고지
+
+CHECKMATE 프로젝트 제작자 박건
+기존 승인 게임 로고를 바탕으로 실행 파일 아이콘을 만들었습니다.
+일부 아트는 OpenAI ImageGen으로 제작 또는 편집했습니다.
+전체 제작 출처는 LICENSES/ASSET_CREDITS.txt에 있습니다.
+
+Python 3.13.7 — PSF 및 포함 구성요소 고지, LICENSES/Python.txt
+Microsoft Visual C++ 런타임 — CPython Windows 배포본의 VCRUNTIME DLL
+OpenSSL — CPython 런타임에서 수집된 바이너리 고지, LICENSES/SDL-components/OpenSSL.txt
+Pico2D 1.5.1 — 배포본의 라이선스, LICENSES/pico2d/
+PySDL2 0.9.17 — Public Domain / zlib, LICENSES/PySDL2/
+pysdl2-dll 2.32.10 — MPL 2.0 패키지 및 SDL 계열 고지, LICENSES/pysdl2-dll/
+SDL2, SDL2_gfx, SDL2_image, SDL2_mixer, SDL2_ttf — SDL 배포본 고지
+FreeType 및 HarfBuzz — SDL_ttf 구성요소 고지, LICENSES/SDL-components/
+PyInstaller 6.22.3 — 배포 부트로더 예외를 포함한 원문, LICENSES/PyInstaller/
+Cinzel 및 Source Sans 3 — SIL Open Font License 1.1, LICENSES/fonts/
+
+Windows에 설치된 맑은 고딕, Georgia, Segoe UI를 실행 시 참조합니다.
+Microsoft 시스템 글꼴 파일은 이 배포본에 포함되지 않습니다.
+
+챕터 음악에는 S. Christian Collins의 GeneralUser GS 악기를 사용한 렌더링과
+RabMusicLab 및 Cinetony의 CC0 녹음이 포함됩니다. SoundFont 원본은 배포하지 않습니다.
+출처와 원문은 LICENSES/SDL-components/ 및 LICENSES/MUSIC_CREDITS.txt에 있습니다.
+
+공식 소스
+https://www.python.org/downloads/release/python-3137/
+https://learn.microsoft.com/en-us/cpp/windows/determining-which-dlls-to-redistribute
+https://github.com/Pico2d/pico2d
+https://github.com/py-sdl/py-sdl2
+https://github.com/a-hurst/pysdl2-dll
+https://github.com/libsdl-org
+https://github.com/pyinstaller/pyinstaller

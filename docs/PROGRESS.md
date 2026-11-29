@@ -1,5 +1,9 @@
 # CHECKMATE 개발 진행 기록
 
+## R7-D1 Windows 독립 실행형 베타
+
+`1a8aa6a`로 Windows 11 x64용 v0.9.0 Beta onedir와 ZIP을 만들었다. unittest 1,699개와 패키지 기반 25스테이지·보스 5전을 통과했다. 최종 ZIP, 빌드 절차, 개발 PC 검증 범위 및 독립 PC 검수 항목을 기록했다. [Windows 베타 제작·검증](TASK5R7D1_WINDOWS_BETA.md)
+
 ## R7-C4-B2 King Pulse 성능
 
 보드 타일의 고정 정점과 UV를 텍스처별로 묶어 제출을 100회에서 2회로 줄였다. 실제 Windows 데스크톱의 최종 6회씩 비교에서 Stage25 Pulse 처리 P99는 5.980→4.506ms였고 수정 후 6회 모두 5.556ms 목표를 충족했다. 전체 unittest 1,699개와 25스테이지·보스 5전, 창·전체화면의 고정 모서리 픽셀 검증을 통과했다. 개별 Pulse 적중 프레임의 예산 초과는 계속 추적한다. [최종 성능·회귀 보고서](TASK5R7C4B2_PULSE.md)
