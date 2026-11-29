@@ -1,5 +1,9 @@
 # CHECKMATE 개발 진행 기록
 
+## R7-D2 Windows 배포 검증
+
+R7-D1 ZIP의 SHA-256과 전체 CRC, 런타임 데이터 223개를 확인했다. Windows 개발 PC에서 배포 EXE의 타이틀·Stage 1 화면, 저장 복구, 동봉 DLL 로드와 오디오 세션을 확인했다. Defender 검사 위협 0건. 사용자가 기술 검증 결과를 승인했으며 기존 ZIP으로 비공개 외부 플레이테스트를 진행할 수 있다. 깨끗한 PC의 오프라인 실행, 실제 조작·청취 및 SmartScreen 검수와 공개 배포 승인은 대기 상태다. [R7-D2 검증 기록과 독립 PC 실기 절차](TASK5R7D2_WINDOWS_RELEASE_QA.md)
+
 ## R7-D1 Windows 독립 실행형 베타
 
 `1a8aa6a`로 Windows 11 x64용 v0.9.0 Beta onedir와 ZIP을 만들었다. unittest 1,699개와 패키지 기반 25스테이지·보스 5전을 통과했다. 최종 ZIP, 빌드 절차, 개발 PC 검증 범위 및 독립 PC 검수 항목을 기록했다. [Windows 베타 제작·검증](TASK5R7D1_WINDOWS_BETA.md)
