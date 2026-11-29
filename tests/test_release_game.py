@@ -154,6 +154,37 @@ class ReleaseSaveTests(unittest.TestCase):
         self.assertEqual(next(self.path.parent.glob('save-recovery-*')).read_bytes(),broken)
         self.assertEqual(SaveStore(self.path).data.bgm,25)
 
+    def test_excessively_nested_primary_recovers_from_backup(self):
+        broken = b'[' * 5000 + b']' * 5000
+        backup = self.path.with_suffix('.bak')
+        saved = SaveData(bgm=25,continue_chapter=1)
+        self.path.write_bytes(broken)
+        backup.write_bytes(encode(saved))
+
+        fresh = SaveStore(self.path)
+        self.assertEqual(fresh.data,saved)
+        self.assertIn('BACKUP LOADED',fresh.notice)
+        self.assertEqual(self.path.read_bytes(),broken)
+        self.assertTrue(fresh.flush())
+        self.assertEqual(next(self.path.parent.glob('save-recovery-*')).read_bytes(),broken)
+        self.assertEqual(SaveStore(self.path).data,saved)
+
+    def test_excessively_nested_backup_keeps_damaged_primary_recoverable(self):
+        broken = b'{not-json'
+        backup = self.path.with_suffix('.bak')
+        nested = b'[' * 5000 + b']' * 5000
+        self.path.write_bytes(broken)
+        backup.write_bytes(nested)
+
+        fresh = SaveStore(self.path)
+        self.assertEqual(fresh.data,SaveData())
+        self.assertIn('BACKUP UNAVAILABLE',fresh.notice)
+        self.assertEqual(self.path.read_bytes(),broken)
+        self.assertEqual(backup.read_bytes(),nested)
+        start_chapter(fresh,1,_new_stage_game,new_game=True)
+        self.assertEqual(next(self.path.parent.glob('save-recovery-*')).read_bytes(),broken)
+        self.assertEqual(SaveStore(self.path).data.continue_chapter,1)
+
     def test_newer_schema_is_read_only_and_unreadable_save_is_reported(self):
         raw = b'{"version": 3}'
         self.path.write_bytes(raw)

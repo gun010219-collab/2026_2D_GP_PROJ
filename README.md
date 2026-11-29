@@ -62,12 +62,12 @@ py -3.13 -m venv .venv
 | 왼쪽 Alt | 패링 |
 | 1/2/3 또는 카드 클릭 | ATTACK / MAX HP / MOVE 강화 (MAX 선택불가) |
 | N | Stage5/10/15/20 보스클리어 후 다음 챕터 |
-| R | GAME_OVER 챕터재시작 / BOSS_CLEAR 동일보스재도전 |
+| R | GAME_OVER에서 현재 챕터 재시작 / Chapter 1~4의 BOSS_CLEAR에서 같은 보스 재도전 |
 | SETTINGS 버튼 | 설정·일시정지 |
 | F11 | 전체화면 전환 |
-| ESC / 창 X | ESC는 설정창이 열렸으면 닫기, 그 외 종료 / 창 X는 종료 |
+| ESC / 창 X | ESC는 설정 닫기, 전투에서 타이틀 복귀, 타이틀에서 종료 / 창 X는 종료 |
 
-챕터 내 잔여HP는 이월한다. ATTACK/MOVE는 회복하지 않고 HP강화는 현재/최대HP각+1이다. 새챕터와GAME_OVER재시작은 HP3/3·MOVE18, 공격레벨계승/복원 규칙을 적용한다. 보스재도전은 기존빌드 최대HP로 회복한다. 영구저장이 없으므로 종료후진행복원을가정하지 않는다.
+챕터 안에서는 현재 HP가 이월된다. ATTACK과 MOVE를 고르면 현재 HP를 유지하고 MAX HP를 고르면 현재·최대 HP가 각각 1 증가한다. 다음 챕터와 GAME_OVER 재시작은 해당 챕터의 진입 빌드로 최대 HP까지 회복한다. 보스 재도전은 보스에 도달한 빌드를 유지하고 최대 HP로 회복한다. 최종 보스는 엔딩의 REPLAY FINAL BOSS에서 재도전한다. CONTINUE는 저장된 챕터의 첫 스테이지와 진입 능력치를 복원한다. [성장 계승과 저장](docs/TASK5R7C3A_GROWTH.md)
 
 자동검사:
 ```powershell
@@ -75,7 +75,7 @@ py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe validate_stage_data.py
 ```
 
-[전체 캠페인 QA·실제성능 측정·인간검수 양식](docs/QA_CAMPAIGN.md).
+[베타 전 최종 캠페인 QA와 Windows 실기 검수표](docs/TASK5R7C4A_CAMPAIGN_QA.md) · [이전 캠페인 QA 기준선](docs/QA_CAMPAIGN.md)
 자동 캠페인 재현은 [tools/campaign_qa.py](tools/campaign_qa.py)를사용하며 일반게임실행에서는자동호출하지않는다.
 
 ## 1차 발표 자료

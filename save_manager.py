@@ -61,7 +61,10 @@ class UnsupportedSave(ValueError):
 
 
 def decode(raw):
-    obj = json.loads(raw)
+    try:
+        obj = json.loads(raw)
+    except RecursionError as exc:
+        raise ValueError('Save data is nested too deeply') from exc
     if not isinstance(obj,dict) or type(obj.get('version')) is not int:
         raise ValueError('Missing save version')
     version = obj.pop('version')

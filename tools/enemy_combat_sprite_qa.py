@@ -27,18 +27,18 @@ from sprite_atlas import DEFAULT_CATALOG, SpriteAtlases
 from tools.player_combat_sprite_qa import percentiles
 from tools.stage5_art_preview import capture_png, open_preview
 
-# Real input paths, source ids and observed release ticks on the current campaign.
+# Real input paths and observed release ticks on the default R7-B4 campaign.
 CASES=(
     (1,'pawn','LLLL',615),(2,'rook','',168),(3,'knight','',84),
     (7,'pawn','LLLL',642),(6,'rook','',208),(7,'knight','',84),
-    (13,'pawn','LLLL',642),(11,'rook','',168),(11,'knight','',111),
+    (13,'pawn','LLLLUU',378),(11,'rook','',168),(11,'knight','',111),
     (17,'pawn','LLLLUUU',285),(16,'rook','',168),(16,'knight','',111),
     (21,'pawn','LLLLUUU',299),(21,'rook','',182),(21,'knight','',124),
 )
 CLIPS=frozenset({'ch1_pawn','ch2_rook','ch3_knight'})
 DIRECTION_CASES=(
     (2,'rook','LLLLLL',234,'left'),(2,'rook','UUUULLLL',306,'up'),
-    (3,'knight','UUUULLLL',192,'left'),(3,'knight','LLLLLL',408,'up'),
+    (3,'knight','UUUULLLL',181,'left'),(3,'knight','LLLLLL',375,'up'),
 )
 
 CASTER_CASES=(
