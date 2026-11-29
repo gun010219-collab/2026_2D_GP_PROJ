@@ -87,20 +87,15 @@ class FrontRenderer:
     def __init__(self,canvas,ui):
         self.c, self.ui = canvas, ui
         self.images = {}
+        self.chapter_images_loaded = False
         fonts = Path(os.environ.get('WINDIR','C:/Windows'))/'Fonts'
         self.credit_font = fonts/'malgun.ttf'
         try:
-            art = {theme:ROOT/'assets'/'themed_arena'/(theme+'.png') for theme in THEMES}
-            if not current_ui(canvas):
-                art.update(player=ROOT/'assets'/'character_concepts'/'player.png',
-                           king=ROOT/'assets'/'character_concepts'/'ch1_king.png')
-            for name,path in art.items():
-                try:
-                    self.images[name] = canvas.load_image(str(path))
-                except OSError:
-                    pass
             if current_ui(canvas):
                 return
+            self._load_chapter_images()
+            self._load_image('player',ROOT/'assets'/'character_concepts'/'player.png')
+            self._load_image('king',ROOT/'assets'/'character_concepts'/'ch1_king.png')
             for file,size,labels in (
                 ('georgia.ttf',80,('CHECKMATE',)),
                 ('georgia.ttf',64,('CHECKMATE',)),
@@ -123,6 +118,18 @@ class FrontRenderer:
         except BaseException:
             self.close()
             raise
+
+    def _load_image(self,name,path):
+        try:
+            self.images[name] = self.c.load_image(str(path))
+        except OSError:
+            pass
+
+    def _load_chapter_images(self):
+        if not self.chapter_images_loaded:
+            for theme in THEMES:
+                self._load_image(theme,ROOT/'assets'/'themed_arena'/(theme+'.png'))
+            self.chapter_images_loaded = True
 
     def title(self,label,x,y,size=80):
         self.ui._label(('front',size,label),x,y)
@@ -252,6 +259,7 @@ class FrontRenderer:
             if data.final_clear:
                 theme.text('CAMPAIGN COMPLETE',775,153,size=18,color=PALE)
         elif screen == 'chapters':
+            self._load_chapter_images()
             current_index = min(selection if hovered is None else hovered,4)
             theme.text('CHAPTER SELECT',398,790,size=54,display=True)
             theme.rule(398,750,268)

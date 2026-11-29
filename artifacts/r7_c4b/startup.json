@@ -1,0 +1,106 @@
+[
+  {
+    "run": 1,
+    "mode": "before",
+    "desktop_focus": false,
+    "startup": {
+      "canvas_ms": 488.149,
+      "title_ms": 698.838,
+      "new_game_to_combat_ms": 110.196,
+      "chapter_select_ms": 9.288
+    },
+    "stages": {},
+    "renderer": "direct3d11"
+  },
+  {
+    "run": 2,
+    "mode": "after",
+    "desktop_focus": false,
+    "startup": {
+      "canvas_ms": 470.707,
+      "title_ms": 549.161,
+      "new_game_to_combat_ms": 101.039,
+      "chapter_select_ms": 136.713
+    },
+    "stages": {},
+    "renderer": "direct3d11"
+  },
+  {
+    "run": 3,
+    "mode": "after",
+    "desktop_focus": false,
+    "startup": {
+      "canvas_ms": 471.116,
+      "title_ms": 548.772,
+      "new_game_to_combat_ms": 99.026,
+      "chapter_select_ms": 135.995
+    },
+    "stages": {},
+    "renderer": "direct3d11"
+  },
+  {
+    "run": 4,
+    "mode": "before",
+    "desktop_focus": false,
+    "startup": {
+      "canvas_ms": 545.931,
+      "title_ms": 768.509,
+      "new_game_to_combat_ms": 112.365,
+      "chapter_select_ms": 10.176
+    },
+    "stages": {},
+    "renderer": "direct3d11"
+  },
+  {
+    "run": 5,
+    "mode": "after",
+    "desktop_focus": false,
+    "startup": {
+      "canvas_ms": 535.095,
+      "title_ms": 623.632,
+      "new_game_to_combat_ms": 110.898,
+      "chapter_select_ms": 149.659
+    },
+    "stages": {},
+    "renderer": "direct3d11"
+  },
+  {
+    "run": 6,
+    "mode": "before",
+    "desktop_focus": false,
+    "startup": {
+      "canvas_ms": 557.086,
+      "title_ms": 781.717,
+      "new_game_to_combat_ms": 113.822,
+      "chapter_select_ms": 9.396
+    },
+    "stages": {},
+    "renderer": "direct3d11"
+  },
+  {
+    "run": 7,
+    "mode": "before",
+    "desktop_focus": false,
+    "startup": {
+      "canvas_ms": 543.388,
+      "title_ms": 769.747,
+      "new_game_to_combat_ms": 107.944,
+      "chapter_select_ms": 9.589
+    },
+    "stages": {},
+    "renderer": "direct3d11"
+  },
+  {
+    "run": 8,
+    "mode": "after",
+    "desktop_focus": false,
+    "startup": {
+      "canvas_ms": 482.425,
+      "title_ms": 560.165,
+      "new_game_to_combat_ms": 99.342,
+      "chapter_select_ms": 138.905
+    },
+    "stages": {},
+    "renderer": "direct3d11"
+  }
+]

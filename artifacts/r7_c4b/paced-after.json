@@ -1,0 +1,676 @@
+{
+  "desktop_focus": false,
+  "startup": {
+    "canvas_ms": 469.393,
+    "title_ms": 547.588,
+    "new_game_to_combat_ms": 96.822
+  },
+  "stages": {
+    "1": {
+      "entry_ms": 96.822,
+      "first_frame_ms": 82.394,
+      "active": {
+        "interval_ms": {
+          "frames": 344,
+          "p50": 5.5159,
+          "p95": 6.0089,
+          "p99": 6.0322,
+          "max_ms": 6.0899,
+          "over_budget": 64
+        },
+        "processing_ms": {
+          "frames": 344,
+          "p50": 0.9466,
+          "p95": 1.4265,
+          "p99": 1.5757,
+          "max_ms": 1.7427,
+          "over_budget": 0
+        },
+        "actual_fps": 180.04,
+        "simulation_hz": 59.66
+      },
+      "last_tick": 120
+    },
+    "2": {
+      "entry_ms": 85.335,
+      "first_frame_ms": 82.777,
+      "active": {
+        "interval_ms": {
+          "frames": 344,
+          "p50": 5.5136,
+          "p95": 6.0141,
+          "p99": 6.0745,
+          "max_ms": 6.0935,
+          "over_budget": 62
+        },
+        "processing_ms": {
+          "frames": 344,
+          "p50": 1.0436,
+          "p95": 1.5016,
+          "p99": 1.7589,
+          "max_ms": 1.9853,
+          "over_budget": 0
+        },
+        "actual_fps": 180.0,
+        "simulation_hz": 59.65
+      },
+      "last_tick": 120
+    },
+    "3": {
+      "entry_ms": 82.882,
+      "first_frame_ms": 80.307,
+      "active": {
+        "interval_ms": {
+          "frames": 344,
+          "p50": 5.5134,
+          "p95": 6.0114,
+          "p99": 6.0228,
+          "max_ms": 6.5757,
+          "over_budget": 55
+        },
+        "processing_ms": {
+          "frames": 344,
+          "p50": 1.1512,
+          "p95": 1.6709,
+          "p99": 2.103,
+          "max_ms": 6.5717,
+          "over_budget": 1
+        },
+        "actual_fps": 179.98,
+        "simulation_hz": 59.65
+      },
+      "last_tick": 120
+    },
+    "4": {
+      "entry_ms": 90.894,
+      "first_frame_ms": 88.398,
+      "active": {
+        "interval_ms": {
+          "frames": 343,
+          "p50": 5.5163,
+          "p95": 6.0051,
+          "p99": 6.0962,
+          "max_ms": 8.1767,
+          "over_budget": 64
+        },
+        "processing_ms": {
+          "frames": 343,
+          "p50": 1.497,
+          "p95": 2.3113,
+          "p99": 3.0584,
+          "max_ms": 8.1727,
+          "over_budget": 1
+        },
+        "actual_fps": 179.99,
+        "simulation_hz": 59.82
+      },
+      "last_tick": 120
+    },
+    "5": {
+      "entry_ms": 110.746,
+      "first_frame_ms": 107.999,
+      "active": {
+        "interval_ms": {
+          "frames": 340,
+          "p50": 5.5146,
+          "p95": 6.0114,
+          "p99": 6.053,
+          "max_ms": 6.0925,
+          "over_budget": 58
+        },
+        "processing_ms": {
+          "frames": 340,
+          "p50": 1.3369,
+          "p95": 2.1221,
+          "p99": 2.7992,
+          "max_ms": 3.3634,
+          "over_budget": 0
+        },
+        "actual_fps": 180.03,
+        "simulation_hz": 59.83
+      },
+      "last_tick": 120
+    },
+    "6": {
+      "entry_ms": 99.276,
+      "first_frame_ms": 95.849,
+      "active": {
+        "interval_ms": {
+          "frames": 342,
+          "p50": 5.5156,
+          "p95": 6.0091,
+          "p99": 6.0299,
+          "max_ms": 6.1016,
+          "over_budget": 55
+        },
+        "processing_ms": {
+          "frames": 342,
+          "p50": 1.3077,
+          "p95": 1.7942,
+          "p99": 2.4929,
+          "max_ms": 4.1226,
+          "over_budget": 0
+        },
+        "actual_fps": 179.98,
+        "simulation_hz": 59.99
+      },
+      "last_tick": 120
+    },
+    "7": {
+      "entry_ms": 83.126,
+      "first_frame_ms": 80.598,
+      "active": {
+        "interval_ms": {
+          "frames": 344,
+          "p50": 5.5167,
+          "p95": 6.0114,
+          "p99": 6.0459,
+          "max_ms": 6.1549,
+          "over_budget": 58
+        },
+        "processing_ms": {
+          "frames": 344,
+          "p50": 1.2928,
+          "p95": 1.859,
+          "p99": 2.5337,
+          "max_ms": 6.0126,
+          "over_budget": 1
+        },
+        "actual_fps": 179.97,
+        "simulation_hz": 59.64
+      },
+      "last_tick": 120
+    },
+    "8": {
+      "entry_ms": 101.513,
+      "first_frame_ms": 97.841,
+      "active": {
+        "interval_ms": {
+          "frames": 342,
+          "p50": 5.5136,
+          "p95": 6.0124,
+          "p99": 6.0697,
+          "max_ms": 6.9884,
+          "over_budget": 58
+        },
+        "processing_ms": {
+          "frames": 342,
+          "p50": 1.492,
+          "p95": 2.3064,
+          "p99": 2.8653,
+          "max_ms": 6.9839,
+          "over_budget": 1
+        },
+        "actual_fps": 180.02,
+        "simulation_hz": 60.01
+      },
+      "last_tick": 120
+    },
+    "9": {
+      "entry_ms": 109.921,
+      "first_frame_ms": 107.198,
+      "active": {
+        "interval_ms": {
+          "frames": 340,
+          "p50": 5.5145,
+          "p95": 6.0077,
+          "p99": 6.0261,
+          "max_ms": 8.7958,
+          "over_budget": 54
+        },
+        "processing_ms": {
+          "frames": 340,
+          "p50": 1.5761,
+          "p95": 2.1867,
+          "p99": 2.601,
+          "max_ms": 8.791,
+          "over_budget": 1
+        },
+        "actual_fps": 180.04,
+        "simulation_hz": 59.84
+      },
+      "last_tick": 120
+    },
+    "10": {
+      "entry_ms": 119.254,
+      "first_frame_ms": 116.411,
+      "active": {
+        "interval_ms": {
+          "frames": 338,
+          "p50": 5.5142,
+          "p95": 6.006,
+          "p99": 6.034,
+          "max_ms": 6.6007,
+          "over_budget": 60
+        },
+        "processing_ms": {
+          "frames": 338,
+          "p50": 1.5505,
+          "p95": 1.9966,
+          "p99": 2.2507,
+          "max_ms": 6.5957,
+          "over_budget": 1
+        },
+        "actual_fps": 179.99,
+        "simulation_hz": 60.17
+      },
+      "last_tick": 120
+    },
+    "11": {
+      "entry_ms": 102.978,
+      "first_frame_ms": 100.002,
+      "active": {
+        "interval_ms": {
+          "frames": 341,
+          "p50": 5.5147,
+          "p95": 6.0093,
+          "p99": 6.0286,
+          "max_ms": 6.6827,
+          "over_budget": 58
+        },
+        "processing_ms": {
+          "frames": 341,
+          "p50": 1.3765,
+          "p95": 1.9562,
+          "p99": 2.069,
+          "max_ms": 6.6772,
+          "over_budget": 1
+        },
+        "actual_fps": 180.04,
+        "simulation_hz": 59.66
+      },
+      "last_tick": 120
+    },
+    "12": {
+      "entry_ms": 118.471,
+      "first_frame_ms": 115.976,
+      "active": {
+        "interval_ms": {
+          "frames": 339,
+          "p50": 5.5153,
+          "p95": 6.0112,
+          "p99": 6.0303,
+          "max_ms": 7.0662,
+          "over_budget": 60
+        },
+        "processing_ms": {
+          "frames": 339,
+          "p50": 1.5664,
+          "p95": 2.0864,
+          "p99": 2.4033,
+          "max_ms": 7.0609,
+          "over_budget": 1
+        },
+        "actual_fps": 180.02,
+        "simulation_hz": 60.01
+      },
+      "last_tick": 120
+    },
+    "13": {
+      "entry_ms": 122.499,
+      "first_frame_ms": 119.756,
+      "active": {
+        "interval_ms": {
+          "frames": 338,
+          "p50": 5.5145,
+          "p95": 6.0138,
+          "p99": 6.0319,
+          "max_ms": 7.3402,
+          "over_budget": 62
+        },
+        "processing_ms": {
+          "frames": 338,
+          "p50": 1.5864,
+          "p95": 2.0343,
+          "p99": 2.5244,
+          "max_ms": 7.3361,
+          "over_budget": 1
+        },
+        "actual_fps": 180.01,
+        "simulation_hz": 59.65
+      },
+      "last_tick": 120
+    },
+    "14": {
+      "entry_ms": 130.234,
+      "first_frame_ms": 127.317,
+      "active": {
+        "interval_ms": {
+          "frames": 337,
+          "p50": 5.5148,
+          "p95": 6.0175,
+          "p99": 6.0277,
+          "max_ms": 6.8482,
+          "over_budget": 60
+        },
+        "processing_ms": {
+          "frames": 337,
+          "p50": 1.6697,
+          "p95": 2.5751,
+          "p99": 4.8912,
+          "max_ms": 6.8428,
+          "over_budget": 2
+        },
+        "actual_fps": 179.97,
+        "simulation_hz": 59.81
+      },
+      "last_tick": 120
+    },
+    "15": {
+      "entry_ms": 135.733,
+      "first_frame_ms": 132.109,
+      "active": {
+        "interval_ms": {
+          "frames": 336,
+          "p50": 5.5146,
+          "p95": 6.0106,
+          "p99": 6.0265,
+          "max_ms": 7.8861,
+          "over_budget": 56
+        },
+        "processing_ms": {
+          "frames": 336,
+          "p50": 1.5858,
+          "p95": 2.0904,
+          "p99": 2.1978,
+          "max_ms": 7.8807,
+          "over_budget": 1
+        },
+        "actual_fps": 180.03,
+        "simulation_hz": 60.01
+      },
+      "last_tick": 120
+    },
+    "16": {
+      "entry_ms": 115.14,
+      "first_frame_ms": 112.057,
+      "active": {
+        "interval_ms": {
+          "frames": 339,
+          "p50": 5.5147,
+          "p95": 6.0134,
+          "p99": 6.0687,
+          "max_ms": 7.3984,
+          "over_budget": 60
+        },
+        "processing_ms": {
+          "frames": 339,
+          "p50": 1.7239,
+          "p95": 2.2183,
+          "p99": 2.7855,
+          "max_ms": 7.3927,
+          "over_budget": 1
+        },
+        "actual_fps": 180.0,
+        "simulation_hz": 60.0
+      },
+      "last_tick": 120
+    },
+    "17": {
+      "entry_ms": 108.14,
+      "first_frame_ms": 105.156,
+      "active": {
+        "interval_ms": {
+          "frames": 341,
+          "p50": 5.513,
+          "p95": 6.01,
+          "p99": 6.0749,
+          "max_ms": 9.7541,
+          "over_budget": 49
+        },
+        "processing_ms": {
+          "frames": 341,
+          "p50": 1.8436,
+          "p95": 2.2782,
+          "p99": 2.4444,
+          "max_ms": 9.7486,
+          "over_budget": 1
+        },
+        "actual_fps": 180.02,
+        "simulation_hz": 59.65
+      },
+      "last_tick": 120
+    },
+    "18": {
+      "entry_ms": 95.499,
+      "first_frame_ms": 92.863,
+      "active": {
+        "interval_ms": {
+          "frames": 343,
+          "p50": 5.5133,
+          "p95": 6.0059,
+          "p99": 6.0218,
+          "max_ms": 7.0192,
+          "over_budget": 62
+        },
+        "processing_ms": {
+          "frames": 343,
+          "p50": 1.4842,
+          "p95": 2.0724,
+          "p99": 2.2553,
+          "max_ms": 7.0136,
+          "over_budget": 1
+        },
+        "actual_fps": 180.04,
+        "simulation_hz": 59.84
+      },
+      "last_tick": 120
+    },
+    "19": {
+      "entry_ms": 102.743,
+      "first_frame_ms": 100.155,
+      "active": {
+        "interval_ms": {
+          "frames": 341,
+          "p50": 5.5123,
+          "p95": 6.0113,
+          "p99": 6.0232,
+          "max_ms": 6.5992,
+          "over_budget": 64
+        },
+        "processing_ms": {
+          "frames": 341,
+          "p50": 1.5418,
+          "p95": 2.2291,
+          "p99": 2.567,
+          "max_ms": 6.5937,
+          "over_budget": 1
+        },
+        "actual_fps": 179.98,
+        "simulation_hz": 59.64
+      },
+      "last_tick": 120
+    },
+    "20": {
+      "entry_ms": 135.688,
+      "first_frame_ms": 132.86,
+      "active": {
+        "interval_ms": {
+          "frames": 336,
+          "p50": 5.5156,
+          "p95": 6.0061,
+          "p99": 6.025,
+          "max_ms": 6.4258,
+          "over_budget": 65
+        },
+        "processing_ms": {
+          "frames": 336,
+          "p50": 1.4721,
+          "p95": 2.098,
+          "p99": 2.3206,
+          "max_ms": 6.4217,
+          "over_budget": 1
+        },
+        "actual_fps": 180.02,
+        "simulation_hz": 60.01
+      },
+      "last_tick": 120
+    },
+    "21": {
+      "entry_ms": 134.505,
+      "first_frame_ms": 131.913,
+      "active": {
+        "interval_ms": {
+          "frames": 336,
+          "p50": 5.5161,
+          "p95": 6.0042,
+          "p99": 6.0225,
+          "max_ms": 9.2355,
+          "over_budget": 61
+        },
+        "processing_ms": {
+          "frames": 336,
+          "p50": 1.5341,
+          "p95": 2.1633,
+          "p99": 2.4685,
+          "max_ms": 9.2299,
+          "over_budget": 1
+        },
+        "actual_fps": 180.0,
+        "simulation_hz": 60.0
+      },
+      "last_tick": 120
+    },
+    "22": {
+      "entry_ms": 129.827,
+      "first_frame_ms": 127.252,
+      "active": {
+        "interval_ms": {
+          "frames": 337,
+          "p50": 5.5156,
+          "p95": 6.0021,
+          "p99": 6.0231,
+          "max_ms": 6.7181,
+          "over_budget": 58
+        },
+        "processing_ms": {
+          "frames": 337,
+          "p50": 1.5921,
+          "p95": 2.226,
+          "p99": 2.4774,
+          "max_ms": 6.7126,
+          "over_budget": 1
+        },
+        "actual_fps": 180.0,
+        "simulation_hz": 59.82
+      },
+      "last_tick": 120
+    },
+    "23": {
+      "entry_ms": 126.979,
+      "first_frame_ms": 124.394,
+      "active": {
+        "interval_ms": {
+          "frames": 337,
+          "p50": 5.5131,
+          "p95": 6.0101,
+          "p99": 6.0252,
+          "max_ms": 6.3535,
+          "over_budget": 61
+        },
+        "processing_ms": {
+          "frames": 337,
+          "p50": 1.5453,
+          "p95": 2.1896,
+          "p99": 2.3263,
+          "max_ms": 6.3486,
+          "over_budget": 1
+        },
+        "actual_fps": 180.0,
+        "simulation_hz": 59.82
+      },
+      "last_tick": 120
+    },
+    "24": {
+      "entry_ms": 132.106,
+      "first_frame_ms": 129.558,
+      "active": {
+        "interval_ms": {
+          "frames": 456,
+          "p50": 5.5136,
+          "p95": 6.0091,
+          "p99": 6.0617,
+          "max_ms": 10.8306,
+          "over_budget": 80
+        },
+        "processing_ms": {
+          "frames": 456,
+          "p50": 1.7767,
+          "p95": 2.6265,
+          "p99": 5.1031,
+          "max_ms": 10.8256,
+          "over_budget": 4
+        },
+        "actual_fps": 179.98,
+        "simulation_hz": 59.99
+      },
+      "last_tick": 160,
+      "impact": {
+        "interval_ms": {
+          "frames": 111,
+          "p50": 5.5144,
+          "p95": 6.0097,
+          "p99": 10.5386,
+          "max_ms": 10.8306,
+          "over_budget": 23
+        },
+        "processing_ms": {
+          "frames": 111,
+          "p50": 2.1894,
+          "p95": 4.0504,
+          "p99": 10.5344,
+          "max_ms": 10.8256,
+          "over_budget": 3
+        },
+        "actual_fps": 180.08,
+        "simulation_hz": 60.03
+      }
+    },
+    "25": {
+      "entry_ms": 146.247,
+      "first_frame_ms": 143.672,
+      "active": {
+        "interval_ms": {
+          "frames": 1216,
+          "p50": 5.5148,
+          "p95": 6.0083,
+          "p99": 6.0284,
+          "max_ms": 13.2736,
+          "over_budget": 232
+        },
+        "processing_ms": {
+          "frames": 1216,
+          "p50": 1.7853,
+          "p95": 2.5299,
+          "p99": 3.67,
+          "max_ms": 13.2604,
+          "over_budget": 5
+        },
+        "actual_fps": 179.79,
+        "simulation_hz": 59.88
+      },
+      "last_tick": 414,
+      "impact": {
+        "interval_ms": {
+          "frames": 110,
+          "p50": 5.5158,
+          "p95": 6.0187,
+          "p99": 7.3957,
+          "max_ms": 13.2736,
+          "over_budget": 25
+        },
+        "processing_ms": {
+          "frames": 110,
+          "p50": 2.3183,
+          "p95": 4.0277,
+          "p99": 7.3918,
+          "max_ms": 13.2604,
+          "over_budget": 4
+        },
+        "actual_fps": 177.67,
+        "simulation_hz": 59.76
+      }
+    }
+  },
+  "renderer": "direct3d11"
+}

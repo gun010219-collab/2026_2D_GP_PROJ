@@ -1,0 +1,8 @@
+{
+  "new_game": 3,
+  "boss_replay": 12,
+  "chapter_transition": 12,
+  "title_return": 3,
+  "game_over_retry": 3,
+  "fullscreen_flips": 24
+}

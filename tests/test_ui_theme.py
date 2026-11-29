@@ -7,7 +7,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import Mock
 
-from front_menu import FrontInput, buttons
+from front_menu import FrontInput, FrontRenderer, THEMES, buttons
 from save_manager import SaveData
 from settings_menu import Rect
 from ui_theme import fitted_rect
@@ -16,6 +16,27 @@ from upgrades import ChapterBuild, UpgradeOffer
 
 
 class UIThemeTests(unittest.TestCase):
+    def test_themed_front_loads_and_releases_chapter_art_only_when_opened(self):
+        canvas = Mock()
+        canvas._checkmate_ui = Mock()
+        canvas._checkmate_ui.pointer.return_value = None
+        canvas.load_image.side_effect = lambda _: SimpleNamespace(texture=object())
+        front = FrontRenderer(canvas,Mock())
+        data = SaveData()
+
+        front.draw_screen('main',data,'',0)
+        front.draw_screen('credits',data,'',0)
+        canvas.load_image.assert_not_called()
+        front.draw_screen('chapters',data,'',0)
+        front.draw_screen('chapters',data,'',4)
+
+        self.assertEqual([Path(call.args[0]).stem for call in canvas.load_image.call_args_list],
+                         list(THEMES))
+        expected = [image.texture for image in front.images.values()]
+        front.close()
+        front.close()
+        self.assertEqual([call.args[0] for call in canvas.SDL_DestroyTexture.call_args_list],expected)
+
     def test_reward_card_hp_notes_use_real_options_and_hide_maxed_effects(self):
         theme = Mock()
         theme.pointer.return_value = None

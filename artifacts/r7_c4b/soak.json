@@ -1,0 +1,3617 @@
+{
+  "pid": 41456,
+  "samples": [
+    {
+      "seconds": 0.099,
+      "phase": "open",
+      "frames": 0,
+      "transitions": 0,
+      "memory_bytes": {
+        "private": 125124608,
+        "working_set": 103555072,
+        "dedicated": 35258368,
+        "shared": 15622144
+      },
+      "live": {
+        "texture": 14,
+        "font": 0,
+        "chunk": 35,
+        "music": 0
+      }
+    },
+    {
+      "seconds": 9.533,
+      "phase": "stage25",
+      "frames": 1650,
+      "transitions": 2,
+      "memory_bytes": {
+        "private": 263327744,
+        "working_set": 196603904,
+        "dedicated": 83525632,
+        "shared": 76668928
+      },
+      "live": {
+        "texture": 229,
+        "font": 12,
+        "chunk": 48,
+        "music": 2
+      }
+    },
+    {
+      "seconds": 18.65,
+      "phase": "stage20",
+      "frames": 3210,
+      "transitions": 6,
+      "memory_bytes": {
+        "private": 296280064,
+        "working_set": 193122304,
+        "dedicated": 80453632,
+        "shared": 55853056
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 27.937,
+      "phase": "stage25",
+      "frames": 4860,
+      "transitions": 8,
+      "memory_bytes": {
+        "private": 237977600,
+        "working_set": 168480768,
+        "dedicated": 83742720,
+        "shared": 63565824
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 37.025,
+      "phase": "stage20",
+      "frames": 6420,
+      "transitions": 12,
+      "memory_bytes": {
+        "private": 315625472,
+        "working_set": 217477120,
+        "dedicated": 80474112,
+        "shared": 55853056
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 46.412,
+      "phase": "stage25",
+      "frames": 8070,
+      "transitions": 14,
+      "memory_bytes": {
+        "private": 240205824,
+        "working_set": 169041920,
+        "dedicated": 83750912,
+        "shared": 63565824
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 55.551,
+      "phase": "stage20",
+      "frames": 9630,
+      "transitions": 18,
+      "memory_bytes": {
+        "private": 290615296,
+        "working_set": 195211264,
+        "dedicated": 80474112,
+        "shared": 55853056
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 64.965,
+      "phase": "stage25",
+      "frames": 11280,
+      "transitions": 20,
+      "memory_bytes": {
+        "private": 238571520,
+        "working_set": 169340928,
+        "dedicated": 83746816,
+        "shared": 63565824
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 74.123,
+      "phase": "stage20",
+      "frames": 12840,
+      "transitions": 24,
+      "memory_bytes": {
+        "private": 293707776,
+        "working_set": 194514944,
+        "dedicated": 80465920,
+        "shared": 55853056
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 83.515,
+      "phase": "stage25",
+      "frames": 14490,
+      "transitions": 26,
+      "memory_bytes": {
+        "private": 238505984,
+        "working_set": 169619456,
+        "dedicated": 83726336,
+        "shared": 63565824
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 92.636,
+      "phase": "stage20",
+      "frames": 16050,
+      "transitions": 30,
+      "memory_bytes": {
+        "private": 297259008,
+        "working_set": 194830336,
+        "dedicated": 80457728,
+        "shared": 55853056
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 102.041,
+      "phase": "stage25",
+      "frames": 17700,
+      "transitions": 32,
+      "memory_bytes": {
+        "private": 237809664,
+        "working_set": 169521152,
+        "dedicated": 83734528,
+        "shared": 63565824
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 111.147,
+      "phase": "stage20",
+      "frames": 19260,
+      "transitions": 36,
+      "memory_bytes": {
+        "private": 291885056,
+        "working_set": 195407872,
+        "dedicated": 80465920,
+        "shared": 55853056
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 120.547,
+      "phase": "stage25",
+      "frames": 20910,
+      "transitions": 38,
+      "memory_bytes": {
+        "private": 237658112,
+        "working_set": 169615360,
+        "dedicated": 83750912,
+        "shared": 63565824
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 129.651,
+      "phase": "stage20",
+      "frames": 22470,
+      "transitions": 42,
+      "memory_bytes": {
+        "private": 286539776,
+        "working_set": 194654208,
+        "dedicated": 80465920,
+        "shared": 55853056
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 139.042,
+      "phase": "stage25",
+      "frames": 24120,
+      "transitions": 44,
+      "memory_bytes": {
+        "private": 237015040,
+        "working_set": 169623552,
+        "dedicated": 83750912,
+        "shared": 63565824
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 148.13,
+      "phase": "stage20",
+      "frames": 25680,
+      "transitions": 48,
+      "memory_bytes": {
+        "private": 293793792,
+        "working_set": 197312512,
+        "dedicated": 80470016,
+        "shared": 55853056
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 157.519,
+      "phase": "stage25",
+      "frames": 27330,
+      "transitions": 50,
+      "memory_bytes": {
+        "private": 238268416,
+        "working_set": 169984000,
+        "dedicated": 83755008,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 166.619,
+      "phase": "stage20",
+      "frames": 28890,
+      "transitions": 54,
+      "memory_bytes": {
+        "private": 289472512,
+        "working_set": 197443584,
+        "dedicated": 80465920,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 176.012,
+      "phase": "stage25",
+      "frames": 30540,
+      "transitions": 56,
+      "memory_bytes": {
+        "private": 238067712,
+        "working_set": 169979904,
+        "dedicated": 83746816,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 185.107,
+      "phase": "stage20",
+      "frames": 32100,
+      "transitions": 60,
+      "memory_bytes": {
+        "private": 292184064,
+        "working_set": 197775360,
+        "dedicated": 80474112,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 194.509,
+      "phase": "stage25",
+      "frames": 33750,
+      "transitions": 62,
+      "memory_bytes": {
+        "private": 239308800,
+        "working_set": 170283008,
+        "dedicated": 83759104,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 203.612,
+      "phase": "stage20",
+      "frames": 35310,
+      "transitions": 66,
+      "memory_bytes": {
+        "private": 286150656,
+        "working_set": 195039232,
+        "dedicated": 80470016,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 213.017,
+      "phase": "stage25",
+      "frames": 36960,
+      "transitions": 68,
+      "memory_bytes": {
+        "private": 237346816,
+        "working_set": 170291200,
+        "dedicated": 83742720,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 222.138,
+      "phase": "stage20",
+      "frames": 38520,
+      "transitions": 72,
+      "memory_bytes": {
+        "private": 303284224,
+        "working_set": 200450048,
+        "dedicated": 80482304,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 231.556,
+      "phase": "stage25",
+      "frames": 40170,
+      "transitions": 74,
+      "memory_bytes": {
+        "private": 238006272,
+        "working_set": 170614784,
+        "dedicated": 83759104,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 240.688,
+      "phase": "stage20",
+      "frames": 41730,
+      "transitions": 78,
+      "memory_bytes": {
+        "private": 295505920,
+        "working_set": 202543104,
+        "dedicated": 80470016,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 250.102,
+      "phase": "stage25",
+      "frames": 43380,
+      "transitions": 80,
+      "memory_bytes": {
+        "private": 239869952,
+        "working_set": 168615936,
+        "dedicated": 83759104,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 259.084,
+      "phase": "stage20",
+      "frames": 44940,
+      "transitions": 84,
+      "memory_bytes": {
+        "private": 298733568,
+        "working_set": 201355264,
+        "dedicated": 80474112,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 268.474,
+      "phase": "stage25",
+      "frames": 46590,
+      "transitions": 86,
+      "memory_bytes": {
+        "private": 238436352,
+        "working_set": 168570880,
+        "dedicated": 83746816,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 277.341,
+      "phase": "stage20",
+      "frames": 48150,
+      "transitions": 90,
+      "memory_bytes": {
+        "private": 285503488,
+        "working_set": 195837952,
+        "dedicated": 80470016,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 286.728,
+      "phase": "stage25",
+      "frames": 49800,
+      "transitions": 92,
+      "memory_bytes": {
+        "private": 239321088,
+        "working_set": 168005632,
+        "dedicated": 83750912,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 295.82,
+      "phase": "stage20",
+      "frames": 51360,
+      "transitions": 96,
+      "memory_bytes": {
+        "private": 295964672,
+        "working_set": 196222976,
+        "dedicated": 80465920,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 305.209,
+      "phase": "stage25",
+      "frames": 53010,
+      "transitions": 98,
+      "memory_bytes": {
+        "private": 238780416,
+        "working_set": 167854080,
+        "dedicated": 83742720,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 314.089,
+      "phase": "stage20",
+      "frames": 54570,
+      "transitions": 102,
+      "memory_bytes": {
+        "private": 298168320,
+        "working_set": 196681728,
+        "dedicated": 80465920,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 323.483,
+      "phase": "stage25",
+      "frames": 56220,
+      "transitions": 104,
+      "memory_bytes": {
+        "private": 239673344,
+        "working_set": 167882752,
+        "dedicated": 83759104,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 332.576,
+      "phase": "stage20",
+      "frames": 57780,
+      "transitions": 108,
+      "memory_bytes": {
+        "private": 300310528,
+        "working_set": 196087808,
+        "dedicated": 80478208,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 341.974,
+      "phase": "stage25",
+      "frames": 59430,
+      "transitions": 110,
+      "memory_bytes": {
+        "private": 239448064,
+        "working_set": 167981056,
+        "dedicated": 83746816,
+        "shared": 63164416
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 351.085,
+      "phase": "stage20",
+      "frames": 60990,
+      "transitions": 114,
+      "memory_bytes": {
+        "private": 294760448,
+        "working_set": 195006464,
+        "dedicated": 80465920,
+        "shared": 55451648
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 360.482,
+      "phase": "stage25",
+      "frames": 62640,
+      "transitions": 116,
+      "memory_bytes": {
+        "private": 240525312,
+        "working_set": 168124416,
+        "dedicated": 83746816,
+        "shared": 63664128
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 369.573,
+      "phase": "stage20",
+      "frames": 64200,
+      "transitions": 120,
+      "memory_bytes": {
+        "private": 302288896,
+        "working_set": 196685824,
+        "dedicated": 80465920,
+        "shared": 55320576
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 378.977,
+      "phase": "stage25",
+      "frames": 65850,
+      "transitions": 122,
+      "memory_bytes": {
+        "private": 238997504,
+        "working_set": 168194048,
+        "dedicated": 83750912,
+        "shared": 63033344
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 388.088,
+      "phase": "stage20",
+      "frames": 67410,
+      "transitions": 126,
+      "memory_bytes": {
+        "private": 296411136,
+        "working_set": 198680576,
+        "dedicated": 80465920,
+        "shared": 55320576
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 397.489,
+      "phase": "stage25",
+      "frames": 69060,
+      "transitions": 128,
+      "memory_bytes": {
+        "private": 240828416,
+        "working_set": 168226816,
+        "dedicated": 83755008,
+        "shared": 63033344
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 406.598,
+      "phase": "stage20",
+      "frames": 70620,
+      "transitions": 132,
+      "memory_bytes": {
+        "private": 295526400,
+        "working_set": 198299648,
+        "dedicated": 80470016,
+        "shared": 55320576
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 415.996,
+      "phase": "stage25",
+      "frames": 72270,
+      "transitions": 134,
+      "memory_bytes": {
+        "private": 239726592,
+        "working_set": 168312832,
+        "dedicated": 83742720,
+        "shared": 63033344
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 425.1,
+      "phase": "stage20",
+      "frames": 73830,
+      "transitions": 138,
+      "memory_bytes": {
+        "private": 299089920,
+        "working_set": 196497408,
+        "dedicated": 80449536,
+        "shared": 55189504
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 434.39,
+      "phase": "stage25",
+      "frames": 75480,
+      "transitions": 140,
+      "memory_bytes": {
+        "private": 241238016,
+        "working_set": 168247296,
+        "dedicated": 83734528,
+        "shared": 62902272
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 443.481,
+      "phase": "stage20",
+      "frames": 77040,
+      "transitions": 144,
+      "memory_bytes": {
+        "private": 299798528,
+        "working_set": 199266304,
+        "dedicated": 80457728,
+        "shared": 55189504
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 452.875,
+      "phase": "stage25",
+      "frames": 78690,
+      "transitions": 146,
+      "memory_bytes": {
+        "private": 239042560,
+        "working_set": 168357888,
+        "dedicated": 83738624,
+        "shared": 62902272
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 461.981,
+      "phase": "stage20",
+      "frames": 80250,
+      "transitions": 150,
+      "memory_bytes": {
+        "private": 299442176,
+        "working_set": 200790016,
+        "dedicated": 80445440,
+        "shared": 55189504
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 471.367,
+      "phase": "stage25",
+      "frames": 81900,
+      "transitions": 152,
+      "memory_bytes": {
+        "private": 239730688,
+        "working_set": 168521728,
+        "dedicated": 83730432,
+        "shared": 62902272
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 480.459,
+      "phase": "stage20",
+      "frames": 83460,
+      "transitions": 156,
+      "memory_bytes": {
+        "private": 289189888,
+        "working_set": 193654784,
+        "dedicated": 80449536,
+        "shared": 55189504
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 489.86,
+      "phase": "stage25",
+      "frames": 85110,
+      "transitions": 158,
+      "memory_bytes": {
+        "private": 239276032,
+        "working_set": 168431616,
+        "dedicated": 83730432,
+        "shared": 62902272
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 498.968,
+      "phase": "stage20",
+      "frames": 86670,
+      "transitions": 162,
+      "memory_bytes": {
+        "private": 295321600,
+        "working_set": 198475776,
+        "dedicated": 80457728,
+        "shared": 55189504
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 508.371,
+      "phase": "stage25",
+      "frames": 88320,
+      "transitions": 164,
+      "memory_bytes": {
+        "private": 239869952,
+        "working_set": 168574976,
+        "dedicated": 83738624,
+        "shared": 62902272
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 517.479,
+      "phase": "stage20",
+      "frames": 89880,
+      "transitions": 168,
+      "memory_bytes": {
+        "private": 291835904,
+        "working_set": 196706304,
+        "dedicated": 80445440,
+        "shared": 55189504
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 526.872,
+      "phase": "stage25",
+      "frames": 91530,
+      "transitions": 170,
+      "memory_bytes": {
+        "private": 240971776,
+        "working_set": 169082880,
+        "dedicated": 83746816,
+        "shared": 62824448
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 535.975,
+      "phase": "stage20",
+      "frames": 93090,
+      "transitions": 174,
+      "memory_bytes": {
+        "private": 295964672,
+        "working_set": 198270976,
+        "dedicated": 80445440,
+        "shared": 55189504
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 545.254,
+      "phase": "stage25",
+      "frames": 94740,
+      "transitions": 176,
+      "memory_bytes": {
+        "private": 240717824,
+        "working_set": 169050112,
+        "dedicated": 83730432,
+        "shared": 62902272
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 554.021,
+      "phase": "stage20",
+      "frames": 96300,
+      "transitions": 180,
+      "memory_bytes": {
+        "private": 302039040,
+        "working_set": 198492160,
+        "dedicated": 80445440,
+        "shared": 55189504
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 563.299,
+      "phase": "stage25",
+      "frames": 97950,
+      "transitions": 182,
+      "memory_bytes": {
+        "private": 239169536,
+        "working_set": 168914944,
+        "dedicated": 83730432,
+        "shared": 62771200
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 572.07,
+      "phase": "stage20",
+      "frames": 99510,
+      "transitions": 186,
+      "memory_bytes": {
+        "private": 297639936,
+        "working_set": 198082560,
+        "dedicated": 80445440,
+        "shared": 55058432
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 581.348,
+      "phase": "stage25",
+      "frames": 101160,
+      "transitions": 188,
+      "memory_bytes": {
+        "private": 240037888,
+        "working_set": 169132032,
+        "dedicated": 83722240,
+        "shared": 62771200
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 590.22,
+      "phase": "stage20",
+      "frames": 102720,
+      "transitions": 192,
+      "memory_bytes": {
+        "private": 295612416,
+        "working_set": 196829184,
+        "dedicated": 80441344,
+        "shared": 55058432
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 599.609,
+      "phase": "stage25",
+      "frames": 104370,
+      "transitions": 194,
+      "memory_bytes": {
+        "private": 241524736,
+        "working_set": 169234432,
+        "dedicated": 83730432,
+        "shared": 62771200
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 608.495,
+      "phase": "stage20",
+      "frames": 105930,
+      "transitions": 198,
+      "memory_bytes": {
+        "private": 294236160,
+        "working_set": 196673536,
+        "dedicated": 80437248,
+        "shared": 55058432
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 617.898,
+      "phase": "stage25",
+      "frames": 107580,
+      "transitions": 200,
+      "memory_bytes": {
+        "private": 241016832,
+        "working_set": 169279488,
+        "dedicated": 83730432,
+        "shared": 62771200
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 626.783,
+      "phase": "stage20",
+      "frames": 109140,
+      "transitions": 204,
+      "memory_bytes": {
+        "private": 302706688,
+        "working_set": 202588160,
+        "dedicated": 80441344,
+        "shared": 55058432
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 636.208,
+      "phase": "stage25",
+      "frames": 110790,
+      "transitions": 206,
+      "memory_bytes": {
+        "private": 239337472,
+        "working_set": 169672704,
+        "dedicated": 83722240,
+        "shared": 62771200
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 645.354,
+      "phase": "stage20",
+      "frames": 112350,
+      "transitions": 210,
+      "memory_bytes": {
+        "private": 290828288,
+        "working_set": 197828608,
+        "dedicated": 80437248,
+        "shared": 55058432
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 654.759,
+      "phase": "stage25",
+      "frames": 114000,
+      "transitions": 212,
+      "memory_bytes": {
+        "private": 238583808,
+        "working_set": 169607168,
+        "dedicated": 83730432,
+        "shared": 62771200
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 663.533,
+      "phase": "stage20",
+      "frames": 115560,
+      "transitions": 216,
+      "memory_bytes": {
+        "private": 297070592,
+        "working_set": 199831552,
+        "dedicated": 80433152,
+        "shared": 55058432
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 672.912,
+      "phase": "stage25",
+      "frames": 117210,
+      "transitions": 218,
+      "memory_bytes": {
+        "private": 239161344,
+        "working_set": 169734144,
+        "dedicated": 83722240,
+        "shared": 62771200
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 681.68,
+      "phase": "stage20",
+      "frames": 118770,
+      "transitions": 222,
+      "memory_bytes": {
+        "private": 303738880,
+        "working_set": 195825664,
+        "dedicated": 80433152,
+        "shared": 55058432
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 691.061,
+      "phase": "stage25",
+      "frames": 120420,
+      "transitions": 224,
+      "memory_bytes": {
+        "private": 241344512,
+        "working_set": 169979904,
+        "dedicated": 83746816,
+        "shared": 62771200
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 699.931,
+      "phase": "stage20",
+      "frames": 121980,
+      "transitions": 228,
+      "memory_bytes": {
+        "private": 294322176,
+        "working_set": 198795264,
+        "dedicated": 80441344,
+        "shared": 55058432
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 709.312,
+      "phase": "stage25",
+      "frames": 123630,
+      "transitions": 230,
+      "memory_bytes": {
+        "private": 241815552,
+        "working_set": 169943040,
+        "dedicated": 83726336,
+        "shared": 62902272
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 718.081,
+      "phase": "stage20",
+      "frames": 125190,
+      "transitions": 234,
+      "memory_bytes": {
+        "private": 339304448,
+        "working_set": 242057216,
+        "dedicated": 80498688,
+        "shared": 55320576
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 727.362,
+      "phase": "stage25",
+      "frames": 126840,
+      "transitions": 236,
+      "memory_bytes": {
+        "private": 243048448,
+        "working_set": 170008576,
+        "dedicated": 83775488,
+        "shared": 63033344
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 736.24,
+      "phase": "stage20",
+      "frames": 128400,
+      "transitions": 240,
+      "memory_bytes": {
+        "private": 305786880,
+        "working_set": 202543104,
+        "dedicated": 80498688,
+        "shared": 55320576
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 745.518,
+      "phase": "stage25",
+      "frames": 130050,
+      "transitions": 242,
+      "memory_bytes": {
+        "private": 241246208,
+        "working_set": 170029056,
+        "dedicated": 83763200,
+        "shared": 63033344
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 754.288,
+      "phase": "stage20",
+      "frames": 131610,
+      "transitions": 246,
+      "memory_bytes": {
+        "private": 301109248,
+        "working_set": 201113600,
+        "dedicated": 80588800,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 763.566,
+      "phase": "stage25",
+      "frames": 133260,
+      "transitions": 248,
+      "memory_bytes": {
+        "private": 242438144,
+        "working_set": 171053056,
+        "dedicated": 83869696,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 772.334,
+      "phase": "stage20",
+      "frames": 134820,
+      "transitions": 252,
+      "memory_bytes": {
+        "private": 331403264,
+        "working_set": 236175360,
+        "dedicated": 80637952,
+        "shared": 56123392
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 781.612,
+      "phase": "stage25",
+      "frames": 136470,
+      "transitions": 254,
+      "memory_bytes": {
+        "private": 241737728,
+        "working_set": 171155456,
+        "dedicated": 83914752,
+        "shared": 63836160
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 790.38,
+      "phase": "stage20",
+      "frames": 138030,
+      "transitions": 258,
+      "memory_bytes": {
+        "private": 291115008,
+        "working_set": 199057408,
+        "dedicated": 80621568,
+        "shared": 56123392
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 799.76,
+      "phase": "stage25",
+      "frames": 139680,
+      "transitions": 260,
+      "memory_bytes": {
+        "private": 243073024,
+        "working_set": 171278336,
+        "dedicated": 83910656,
+        "shared": 63836160
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 808.63,
+      "phase": "stage20",
+      "frames": 141240,
+      "transitions": 264,
+      "memory_bytes": {
+        "private": 304091136,
+        "working_set": 201625600,
+        "dedicated": 80629760,
+        "shared": 56123392
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 818.012,
+      "phase": "stage25",
+      "frames": 142890,
+      "transitions": 266,
+      "memory_bytes": {
+        "private": 244498432,
+        "working_set": 171544576,
+        "dedicated": 83910656,
+        "shared": 63836160
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 826.79,
+      "phase": "stage20",
+      "frames": 144450,
+      "transitions": 270,
+      "memory_bytes": {
+        "private": 300646400,
+        "working_set": 199548928,
+        "dedicated": 80613376,
+        "shared": 56123392
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 836.174,
+      "phase": "stage25",
+      "frames": 146100,
+      "transitions": 272,
+      "memory_bytes": {
+        "private": 243347456,
+        "working_set": 171323392,
+        "dedicated": 83894272,
+        "shared": 63836160
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 845.053,
+      "phase": "stage20",
+      "frames": 147660,
+      "transitions": 276,
+      "memory_bytes": {
+        "private": 298340352,
+        "working_set": 198369280,
+        "dedicated": 80601088,
+        "shared": 56123392
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 854.346,
+      "phase": "stage25",
+      "frames": 149310,
+      "transitions": 278,
+      "memory_bytes": {
+        "private": 244174848,
+        "working_set": 171597824,
+        "dedicated": 83877888,
+        "shared": 63836160
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 863.431,
+      "phase": "stage20",
+      "frames": 150870,
+      "transitions": 282,
+      "memory_bytes": {
+        "private": 296472576,
+        "working_set": 197906432,
+        "dedicated": 80580608,
+        "shared": 56123392
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 872.828,
+      "phase": "stage25",
+      "frames": 152520,
+      "transitions": 284,
+      "memory_bytes": {
+        "private": 242954240,
+        "working_set": 171368448,
+        "dedicated": 83865600,
+        "shared": 63836160
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 881.606,
+      "phase": "stage20",
+      "frames": 154080,
+      "transitions": 288,
+      "memory_bytes": {
+        "private": 300613632,
+        "working_set": 200527872,
+        "dedicated": 80572416,
+        "shared": 56123392
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 890.986,
+      "phase": "stage25",
+      "frames": 155730,
+      "transitions": 290,
+      "memory_bytes": {
+        "private": 243908608,
+        "working_set": 171671552,
+        "dedicated": 83845120,
+        "shared": 63836160
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 899.867,
+      "phase": "stage20",
+      "frames": 157290,
+      "transitions": 294,
+      "memory_bytes": {
+        "private": 294273024,
+        "working_set": 195706880,
+        "dedicated": 80560128,
+        "shared": 56123392
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 909.145,
+      "phase": "stage25",
+      "frames": 158940,
+      "transitions": 296,
+      "memory_bytes": {
+        "private": 242487296,
+        "working_set": 171429888,
+        "dedicated": 83828736,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 917.916,
+      "phase": "stage20",
+      "frames": 160500,
+      "transitions": 300,
+      "memory_bytes": {
+        "private": 303996928,
+        "working_set": 199389184,
+        "dedicated": 80535552,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 927.301,
+      "phase": "stage25",
+      "frames": 162150,
+      "transitions": 302,
+      "memory_bytes": {
+        "private": 244035584,
+        "working_set": 171585536,
+        "dedicated": 83808256,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 936.071,
+      "phase": "stage20",
+      "frames": 163710,
+      "transitions": 306,
+      "memory_bytes": {
+        "private": 295305216,
+        "working_set": 198852608,
+        "dedicated": 80551936,
+        "shared": 55861248
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 945.454,
+      "phase": "stage25",
+      "frames": 165360,
+      "transitions": 308,
+      "memory_bytes": {
+        "private": 240406528,
+        "working_set": 171589632,
+        "dedicated": 83832832,
+        "shared": 63574016
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 954.324,
+      "phase": "stage20",
+      "frames": 166920,
+      "transitions": 312,
+      "memory_bytes": {
+        "private": 306311168,
+        "working_set": 203620352,
+        "dedicated": 80539648,
+        "shared": 55861248
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 963.706,
+      "phase": "stage25",
+      "frames": 168570,
+      "transitions": 314,
+      "memory_bytes": {
+        "private": 241393664,
+        "working_set": 171393024,
+        "dedicated": 83824640,
+        "shared": 63574016
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 972.477,
+      "phase": "stage20",
+      "frames": 170130,
+      "transitions": 318,
+      "memory_bytes": {
+        "private": 297312256,
+        "working_set": 199614464,
+        "dedicated": 80535552,
+        "shared": 55861248
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 981.857,
+      "phase": "stage25",
+      "frames": 171780,
+      "transitions": 320,
+      "memory_bytes": {
+        "private": 243503104,
+        "working_set": 171417600,
+        "dedicated": 83804160,
+        "shared": 63574016
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 990.626,
+      "phase": "stage20",
+      "frames": 173340,
+      "transitions": 324,
+      "memory_bytes": {
+        "private": 297611264,
+        "working_set": 200589312,
+        "dedicated": 80519168,
+        "shared": 55861248
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1000.008,
+      "phase": "stage25",
+      "frames": 174990,
+      "transitions": 326,
+      "memory_bytes": {
+        "private": 243625984,
+        "working_set": 171446272,
+        "dedicated": 83812352,
+        "shared": 63574016
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1008.786,
+      "phase": "stage20",
+      "frames": 176550,
+      "transitions": 330,
+      "memory_bytes": {
+        "private": 300101632,
+        "working_set": 197619712,
+        "dedicated": 80523264,
+        "shared": 55861248
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1018.169,
+      "phase": "stage25",
+      "frames": 178200,
+      "transitions": 332,
+      "memory_bytes": {
+        "private": 241872896,
+        "working_set": 171544576,
+        "dedicated": 83804160,
+        "shared": 63574016
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1026.939,
+      "phase": "stage20",
+      "frames": 179760,
+      "transitions": 336,
+      "memory_bytes": {
+        "private": 297074688,
+        "working_set": 202055680,
+        "dedicated": 80515072,
+        "shared": 55861248
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1036.317,
+      "phase": "stage25",
+      "frames": 181410,
+      "transitions": 338,
+      "memory_bytes": {
+        "private": 242139136,
+        "working_set": 171606016,
+        "dedicated": 83791872,
+        "shared": 63574016
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1045.087,
+      "phase": "stage20",
+      "frames": 182970,
+      "transitions": 342,
+      "memory_bytes": {
+        "private": 415510528,
+        "working_set": 314511360,
+        "dedicated": 80662528,
+        "shared": 55992320
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1054.367,
+      "phase": "stage25",
+      "frames": 184620,
+      "transitions": 344,
+      "memory_bytes": {
+        "private": 242700288,
+        "working_set": 171507712,
+        "dedicated": 83951616,
+        "shared": 63705088
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1063.137,
+      "phase": "stage20",
+      "frames": 186180,
+      "transitions": 348,
+      "memory_bytes": {
+        "private": 302243840,
+        "working_set": 197484544,
+        "dedicated": 80658432,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1072.515,
+      "phase": "stage25",
+      "frames": 187830,
+      "transitions": 350,
+      "memory_bytes": {
+        "private": 241479680,
+        "working_set": 171737088,
+        "dedicated": 83918848,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1081.292,
+      "phase": "stage20",
+      "frames": 189390,
+      "transitions": 354,
+      "memory_bytes": {
+        "private": 293482496,
+        "working_set": 196448256,
+        "dedicated": 80617472,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1090.569,
+      "phase": "stage25",
+      "frames": 191040,
+      "transitions": 356,
+      "memory_bytes": {
+        "private": 242286592,
+        "working_set": 171900928,
+        "dedicated": 83894272,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1099.539,
+      "phase": "stage20",
+      "frames": 192600,
+      "transitions": 360,
+      "memory_bytes": {
+        "private": 299765760,
+        "working_set": 202457088,
+        "dedicated": 80588800,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1108.816,
+      "phase": "stage25",
+      "frames": 194250,
+      "transitions": 362,
+      "memory_bytes": {
+        "private": 243044352,
+        "working_set": 171884544,
+        "dedicated": 83881984,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1117.588,
+      "phase": "stage20",
+      "frames": 195810,
+      "transitions": 366,
+      "memory_bytes": {
+        "private": 301137920,
+        "working_set": 200376320,
+        "dedicated": 80588800,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1126.968,
+      "phase": "stage25",
+      "frames": 197460,
+      "transitions": 368,
+      "memory_bytes": {
+        "private": 244371456,
+        "working_set": 171843584,
+        "dedicated": 83873792,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1135.841,
+      "phase": "stage20",
+      "frames": 199020,
+      "transitions": 372,
+      "memory_bytes": {
+        "private": 297775104,
+        "working_set": 197918720,
+        "dedicated": 80584704,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1145.222,
+      "phase": "stage25",
+      "frames": 200670,
+      "transitions": 374,
+      "memory_bytes": {
+        "private": 242872320,
+        "working_set": 171859968,
+        "dedicated": 83873792,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1154.099,
+      "phase": "stage20",
+      "frames": 202230,
+      "transitions": 378,
+      "memory_bytes": {
+        "private": 300269568,
+        "working_set": 200384512,
+        "dedicated": 80572416,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1163.381,
+      "phase": "stage25",
+      "frames": 203880,
+      "transitions": 380,
+      "memory_bytes": {
+        "private": 244113408,
+        "working_set": 171675648,
+        "dedicated": 83857408,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1172.151,
+      "phase": "stage20",
+      "frames": 205440,
+      "transitions": 384,
+      "memory_bytes": {
+        "private": 302792704,
+        "working_set": 202268672,
+        "dedicated": 80560128,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1181.433,
+      "phase": "stage25",
+      "frames": 207090,
+      "transitions": 386,
+      "memory_bytes": {
+        "private": 244748288,
+        "working_set": 172072960,
+        "dedicated": 83841024,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1190.407,
+      "phase": "stage20",
+      "frames": 208650,
+      "transitions": 390,
+      "memory_bytes": {
+        "private": 387330048,
+        "working_set": 281886720,
+        "dedicated": 80596992,
+        "shared": 55844864
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1199.686,
+      "phase": "stage25",
+      "frames": 210300,
+      "transitions": 392,
+      "memory_bytes": {
+        "private": 245342208,
+        "working_set": 171765760,
+        "dedicated": 83890176,
+        "shared": 63557632
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1208.473,
+      "phase": "stage20",
+      "frames": 211860,
+      "transitions": 396,
+      "memory_bytes": {
+        "private": 307986432,
+        "working_set": 207671296,
+        "dedicated": 80592896,
+        "shared": 55844864
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1217.753,
+      "phase": "stage25",
+      "frames": 213510,
+      "transitions": 398,
+      "memory_bytes": {
+        "private": 244379648,
+        "working_set": 171970560,
+        "dedicated": 83865600,
+        "shared": 63557632
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1226.624,
+      "phase": "stage20",
+      "frames": 215070,
+      "transitions": 402,
+      "memory_bytes": {
+        "private": 299446272,
+        "working_set": 202985472,
+        "dedicated": 80580608,
+        "shared": 55844864
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1235.903,
+      "phase": "stage25",
+      "frames": 216720,
+      "transitions": 404,
+      "memory_bytes": {
+        "private": 243933184,
+        "working_set": 172806144,
+        "dedicated": 83861504,
+        "shared": 63557632
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1244.673,
+      "phase": "stage20",
+      "frames": 218280,
+      "transitions": 408,
+      "memory_bytes": {
+        "private": 303362048,
+        "working_set": 206233600,
+        "dedicated": 80580608,
+        "shared": 55844864
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1253.952,
+      "phase": "stage25",
+      "frames": 219930,
+      "transitions": 410,
+      "memory_bytes": {
+        "private": 246214656,
+        "working_set": 172077056,
+        "dedicated": 83841024,
+        "shared": 63557632
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1262.721,
+      "phase": "stage20",
+      "frames": 221490,
+      "transitions": 414,
+      "memory_bytes": {
+        "private": 303931392,
+        "working_set": 205426688,
+        "dedicated": 80551936,
+        "shared": 55844864
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1272.0,
+      "phase": "stage25",
+      "frames": 223140,
+      "transitions": 416,
+      "memory_bytes": {
+        "private": 243826688,
+        "working_set": 171659264,
+        "dedicated": 83836928,
+        "shared": 63557632
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1280.974,
+      "phase": "stage20",
+      "frames": 224700,
+      "transitions": 420,
+      "memory_bytes": {
+        "private": 305872896,
+        "working_set": 202924032,
+        "dedicated": 80543744,
+        "shared": 55844864
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1290.253,
+      "phase": "stage25",
+      "frames": 226350,
+      "transitions": 422,
+      "memory_bytes": {
+        "private": 244211712,
+        "working_set": 171851776,
+        "dedicated": 83828736,
+        "shared": 63557632
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1299.023,
+      "phase": "stage20",
+      "frames": 227910,
+      "transitions": 426,
+      "memory_bytes": {
+        "private": 301367296,
+        "working_set": 204644352,
+        "dedicated": 80527360,
+        "shared": 55844864
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1308.406,
+      "phase": "stage25",
+      "frames": 229560,
+      "transitions": 428,
+      "memory_bytes": {
+        "private": 244293632,
+        "working_set": 172326912,
+        "dedicated": 83820544,
+        "shared": 63557632
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1317.279,
+      "phase": "stage20",
+      "frames": 231120,
+      "transitions": 432,
+      "memory_bytes": {
+        "private": 298598400,
+        "working_set": 202711040,
+        "dedicated": 80531456,
+        "shared": 55844864
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1326.659,
+      "phase": "stage25",
+      "frames": 232770,
+      "transitions": 434,
+      "memory_bytes": {
+        "private": 244391936,
+        "working_set": 171962368,
+        "dedicated": 83804160,
+        "shared": 63557632
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1335.534,
+      "phase": "stage20",
+      "frames": 234330,
+      "transitions": 438,
+      "memory_bytes": {
+        "private": 304549888,
+        "working_set": 204398592,
+        "dedicated": 80523264,
+        "shared": 55844864
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1344.912,
+      "phase": "stage25",
+      "frames": 235980,
+      "transitions": 440,
+      "memory_bytes": {
+        "private": 243662848,
+        "working_set": 172138496,
+        "dedicated": 83804160,
+        "shared": 63557632
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1353.782,
+      "phase": "stage20",
+      "frames": 237540,
+      "transitions": 444,
+      "memory_bytes": {
+        "private": 305430528,
+        "working_set": 207425536,
+        "dedicated": 80527360,
+        "shared": 55844864
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1363.062,
+      "phase": "stage25",
+      "frames": 239190,
+      "transitions": 446,
+      "memory_bytes": {
+        "private": 244289536,
+        "working_set": 171700224,
+        "dedicated": 83783680,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1371.832,
+      "phase": "stage20",
+      "frames": 240750,
+      "transitions": 450,
+      "memory_bytes": {
+        "private": 302870528,
+        "working_set": 205254656,
+        "dedicated": 80519168,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1381.112,
+      "phase": "stage25",
+      "frames": 242400,
+      "transitions": 452,
+      "memory_bytes": {
+        "private": 246550528,
+        "working_set": 171790336,
+        "dedicated": 83800064,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1389.883,
+      "phase": "stage20",
+      "frames": 243960,
+      "transitions": 456,
+      "memory_bytes": {
+        "private": 308834304,
+        "working_set": 206827520,
+        "dedicated": 80510976,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1399.267,
+      "phase": "stage25",
+      "frames": 245610,
+      "transitions": 458,
+      "memory_bytes": {
+        "private": 244293632,
+        "working_set": 171851776,
+        "dedicated": 83791872,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1408.04,
+      "phase": "stage20",
+      "frames": 247170,
+      "transitions": 462,
+      "memory_bytes": {
+        "private": 311201792,
+        "working_set": 206974976,
+        "dedicated": 80498688,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1417.421,
+      "phase": "stage25",
+      "frames": 248820,
+      "transitions": 464,
+      "memory_bytes": {
+        "private": 244748288,
+        "working_set": 172101632,
+        "dedicated": 83783680,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1426.19,
+      "phase": "stage20",
+      "frames": 250380,
+      "transitions": 468,
+      "memory_bytes": {
+        "private": 303599616,
+        "working_set": 204427264,
+        "dedicated": 80502784,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1435.581,
+      "phase": "stage25",
+      "frames": 252030,
+      "transitions": 470,
+      "memory_bytes": {
+        "private": 244830208,
+        "working_set": 171859968,
+        "dedicated": 83779584,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1444.35,
+      "phase": "stage20",
+      "frames": 253590,
+      "transitions": 474,
+      "memory_bytes": {
+        "private": 307429376,
+        "working_set": 206286848,
+        "dedicated": 80502784,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1453.731,
+      "phase": "stage25",
+      "frames": 255240,
+      "transitions": 476,
+      "memory_bytes": {
+        "private": 245022720,
+        "working_set": 171868160,
+        "dedicated": 83787776,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1462.501,
+      "phase": "stage20",
+      "frames": 256800,
+      "transitions": 480,
+      "memory_bytes": {
+        "private": 302247936,
+        "working_set": 205598720,
+        "dedicated": 80498688,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1471.893,
+      "phase": "stage25",
+      "frames": 258450,
+      "transitions": 482,
+      "memory_bytes": {
+        "private": 244469760,
+        "working_set": 171802624,
+        "dedicated": 83783680,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1480.773,
+      "phase": "stage20",
+      "frames": 260010,
+      "transitions": 486,
+      "memory_bytes": {
+        "private": 299855872,
+        "working_set": 199532544,
+        "dedicated": 80490496,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1490.052,
+      "phase": "stage25",
+      "frames": 261660,
+      "transitions": 488,
+      "memory_bytes": {
+        "private": 244248576,
+        "working_set": 171868160,
+        "dedicated": 83779584,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1498.922,
+      "phase": "stage20",
+      "frames": 263220,
+      "transitions": 492,
+      "memory_bytes": {
+        "private": 309460992,
+        "working_set": 209821696,
+        "dedicated": 80486400,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1508.199,
+      "phase": "stage25",
+      "frames": 264870,
+      "transitions": 494,
+      "memory_bytes": {
+        "private": 244350976,
+        "working_set": 171896832,
+        "dedicated": 83771392,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1517.077,
+      "phase": "stage20",
+      "frames": 266430,
+      "transitions": 498,
+      "memory_bytes": {
+        "private": 311459840,
+        "working_set": 207118336,
+        "dedicated": 80494592,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1526.465,
+      "phase": "stage25",
+      "frames": 268080,
+      "transitions": 500,
+      "memory_bytes": {
+        "private": 243949568,
+        "working_set": 171835392,
+        "dedicated": 83763200,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1535.336,
+      "phase": "stage20",
+      "frames": 269640,
+      "transitions": 504,
+      "memory_bytes": {
+        "private": 302874624,
+        "working_set": 205537280,
+        "dedicated": 80482304,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1544.716,
+      "phase": "stage25",
+      "frames": 271290,
+      "transitions": 506,
+      "memory_bytes": {
+        "private": 245063680,
+        "working_set": 171900928,
+        "dedicated": 83771392,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1553.587,
+      "phase": "stage20",
+      "frames": 272850,
+      "transitions": 510,
+      "memory_bytes": {
+        "private": 305438720,
+        "working_set": 203329536,
+        "dedicated": 80474112,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1562.866,
+      "phase": "stage25",
+      "frames": 274500,
+      "transitions": 512,
+      "memory_bytes": {
+        "private": 244023296,
+        "working_set": 171847680,
+        "dedicated": 83759104,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1571.746,
+      "phase": "stage20",
+      "frames": 276060,
+      "transitions": 516,
+      "memory_bytes": {
+        "private": 301281280,
+        "working_set": 204238848,
+        "dedicated": 80551936,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1581.024,
+      "phase": "stage25",
+      "frames": 277710,
+      "transitions": 518,
+      "memory_bytes": {
+        "private": 243605504,
+        "working_set": 171970560,
+        "dedicated": 83836928,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1589.793,
+      "phase": "stage20",
+      "frames": 279270,
+      "transitions": 522,
+      "memory_bytes": {
+        "private": 300605440,
+        "working_set": 200683520,
+        "dedicated": 80560128,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1599.072,
+      "phase": "stage25",
+      "frames": 280920,
+      "transitions": 524,
+      "memory_bytes": {
+        "private": 245510144,
+        "working_set": 171896832,
+        "dedicated": 83836928,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1608.048,
+      "phase": "stage20",
+      "frames": 282480,
+      "transitions": 528,
+      "memory_bytes": {
+        "private": 312365056,
+        "working_set": 207572992,
+        "dedicated": 80547840,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1617.327,
+      "phase": "stage25",
+      "frames": 284130,
+      "transitions": 530,
+      "memory_bytes": {
+        "private": 244391936,
+        "working_set": 171753472,
+        "dedicated": 83828736,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1626.306,
+      "phase": "stage20",
+      "frames": 285690,
+      "transitions": 534,
+      "memory_bytes": {
+        "private": 306143232,
+        "working_set": 205418496,
+        "dedicated": 80609280,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1635.687,
+      "phase": "stage25",
+      "frames": 287340,
+      "transitions": 536,
+      "memory_bytes": {
+        "private": 244285440,
+        "working_set": 172175360,
+        "dedicated": 83877888,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1644.773,
+      "phase": "stage20",
+      "frames": 288900,
+      "transitions": 540,
+      "memory_bytes": {
+        "private": 306458624,
+        "working_set": 202534912,
+        "dedicated": 80596992,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1654.166,
+      "phase": "stage25",
+      "frames": 290550,
+      "transitions": 542,
+      "memory_bytes": {
+        "private": 244035584,
+        "working_set": 172007424,
+        "dedicated": 83881984,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1663.246,
+      "phase": "stage20",
+      "frames": 292110,
+      "transitions": 546,
+      "memory_bytes": {
+        "private": 294256640,
+        "working_set": 198184960,
+        "dedicated": 80576512,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1672.529,
+      "phase": "stage25",
+      "frames": 293760,
+      "transitions": 548,
+      "memory_bytes": {
+        "private": 243388416,
+        "working_set": 172068864,
+        "dedicated": 83853312,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1681.614,
+      "phase": "stage20",
+      "frames": 295320,
+      "transitions": 552,
+      "memory_bytes": {
+        "private": 297455616,
+        "working_set": 202493952,
+        "dedicated": 80564224,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1691.015,
+      "phase": "stage25",
+      "frames": 296970,
+      "transitions": 554,
+      "memory_bytes": {
+        "private": 244539392,
+        "working_set": 171978752,
+        "dedicated": 83836928,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1700.151,
+      "phase": "stage20",
+      "frames": 298530,
+      "transitions": 558,
+      "memory_bytes": {
+        "private": 298524672,
+        "working_set": 203677696,
+        "dedicated": 80551936,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1709.542,
+      "phase": "stage25",
+      "frames": 300180,
+      "transitions": 560,
+      "memory_bytes": {
+        "private": 244396032,
+        "working_set": 172204032,
+        "dedicated": 83828736,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1718.631,
+      "phase": "stage20",
+      "frames": 301740,
+      "transitions": 564,
+      "memory_bytes": {
+        "private": 299622400,
+        "working_set": 199450624,
+        "dedicated": 80535552,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1728.02,
+      "phase": "stage25",
+      "frames": 303390,
+      "transitions": 566,
+      "memory_bytes": {
+        "private": 243695616,
+        "working_set": 172191744,
+        "dedicated": 83832832,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1737.107,
+      "phase": "stage20",
+      "frames": 304950,
+      "transitions": 570,
+      "memory_bytes": {
+        "private": 303837184,
+        "working_set": 205893632,
+        "dedicated": 80539648,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1746.493,
+      "phase": "stage25",
+      "frames": 306600,
+      "transitions": 572,
+      "memory_bytes": {
+        "private": 245092352,
+        "working_set": 172052480,
+        "dedicated": 83816448,
+        "shared": 63426560
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1755.581,
+      "phase": "stage20",
+      "frames": 308160,
+      "transitions": 576,
+      "memory_bytes": {
+        "private": 296099840,
+        "working_set": 196677632,
+        "dedicated": 80527360,
+        "shared": 55713792
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1764.97,
+      "phase": "stage25",
+      "frames": 309810,
+      "transitions": 578,
+      "memory_bytes": {
+        "private": 242323456,
+        "working_set": 172048384,
+        "dedicated": 83816448,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1774.055,
+      "phase": "stage20",
+      "frames": 311370,
+      "transitions": 582,
+      "memory_bytes": {
+        "private": 294547456,
+        "working_set": 200884224,
+        "dedicated": 80523264,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1783.444,
+      "phase": "stage25",
+      "frames": 313020,
+      "transitions": 584,
+      "memory_bytes": {
+        "private": 242806784,
+        "working_set": 172130304,
+        "dedicated": 83816448,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1792.524,
+      "phase": "stage20",
+      "frames": 314580,
+      "transitions": 588,
+      "memory_bytes": {
+        "private": 305762304,
+        "working_set": 202420224,
+        "dedicated": 80515072,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1801.919,
+      "phase": "stage25",
+      "frames": 316230,
+      "transitions": 590,
+      "memory_bytes": {
+        "private": 244584448,
+        "working_set": 172347392,
+        "dedicated": 83795968,
+        "shared": 63295488
+      },
+      "live": {
+        "texture": 251,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1811.01,
+      "phase": "stage20",
+      "frames": 317790,
+      "transitions": 594,
+      "memory_bytes": {
+        "private": 310558720,
+        "working_set": 202948608,
+        "dedicated": 80519168,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 249,
+        "font": 12,
+        "chunk": 52,
+        "music": 6
+      }
+    },
+    {
+      "seconds": 1811.012,
+      "phase": "released",
+      "frames": 317790,
+      "transitions": 594,
+      "memory_bytes": {
+        "private": 308404224,
+        "working_set": 200654848,
+        "dedicated": 80519168,
+        "shared": 55582720
+      },
+      "live": {
+        "texture": 0,
+        "font": 0,
+        "chunk": 0,
+        "music": 0
+      }
+    }
+  ],
+  "created": {
+    "texture": 11119,
+    "chunk": 52,
+    "music": 6,
+    "font": 12
+  },
+  "freed": {
+    "texture": 11119,
+    "chunk": 52,
+    "music": 6,
+    "font": 12
+  }
+}

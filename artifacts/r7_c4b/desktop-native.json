@@ -1,0 +1,43 @@
+{
+  "f11_states": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false
+  ],
+  "resized": [
+    1060,
+    710
+  ],
+  "settings_click": true,
+  "restart": 5,
+  "next_stage": 6,
+  "alt_tab_owned_windows": true,
+  "paused_tick": 1,
+  "fresh_move": [
+    6,
+    1
+  ],
+  "quit": "exit",
+  "frames": 405,
+  "stage6_work_ms": {
+    "frames": 300,
+    "p50": 1.6184,
+    "p95": 4.0036,
+    "p99": 6.0754,
+    "max_ms": 29.8883,
+    "over_budget": 4
+  },
+  "stage6_paced_ms": {
+    "frames": 299,
+    "p50": 5.5215,
+    "p95": 6.2015,
+    "p99": 14.8376,
+    "max_ms": 19.8597,
+    "over_budget": 98
+  }
+}
