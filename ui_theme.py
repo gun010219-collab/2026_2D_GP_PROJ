@@ -55,16 +55,16 @@ class UITheme:
             self.close()
             raise
 
-    def _text_texture(self, text, size, display, color):
-        key = (text, size, display, color)
+    def _text_texture(self, text, size, display, color, font_path):
+        key = (text, size, display, color, font_path)
         if key in self.textures:
             self.textures.move_to_end(key)
             return self.textures[key]
         canvas = self.canvas
-        font_key = (display, size)
+        font_key = (display, size, font_path)
         if font_key not in self.fonts:
             name = 'Cinzel.ttf' if display else 'SourceSans3-Regular.ttf'
-            self.fonts[font_key] = canvas.load_font(str(ASSETS/'fonts'/name), size).font
+            self.fonts[font_key] = canvas.load_font(str(font_path or ASSETS/'fonts'/name), size).font
         surface = canvas.TTF_RenderUTF8_Blended(
             self.fonts[font_key], text.encode('utf-8'), canvas.SDL_Color(*color,255))
         if not surface:
@@ -87,10 +87,11 @@ class UITheme:
                                     int(box.width),int(box.height))
         self.canvas.SDL_RenderCopy(self.canvas.renderer,texture,None,c.byref(rect))
 
-    def text(self, text, x, y, *, size=22, color=SILVER, display=False, align='center', width=None):
+    def text(self, text, x, y, *, size=22, color=SILVER, display=False, align='center', width=None,
+             font_path=None):
         if not text:
             return
-        texture, w, h = self._text_texture(text,size,display,color)
+        texture, w, h = self._text_texture(text,size,display,color,font_path)
         if width and w > width:
             h = round(h * width / w)
             w = width

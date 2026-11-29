@@ -15,6 +15,15 @@ ROOT = Path(__file__).resolve().parent
 GOLD = (223,194,130)
 LIGHT = (237,232,216)
 DIM = (128,129,139)
+CREDIT_NAME = '박건'
+CREDIT_NAME_SIZE = 44
+CREDIT_LINES = (
+    ('CREATED & DIRECTED BY',556,True),
+    ('Game Design · Programming',451,False),
+    ('Art Direction · Game Production',419,False),
+    ('SOLO GAME PROJECT',365,True),
+    ('Thank you for playing.',318,False),
+)
 
 
 @dataclass(frozen=True)
@@ -78,6 +87,8 @@ class FrontRenderer:
     def __init__(self,canvas,ui):
         self.c, self.ui = canvas, ui
         self.images = {}
+        fonts = Path(os.environ.get('WINDIR','C:/Windows'))/'Fonts'
+        self.credit_font = fonts/'malgun.ttf'
         try:
             art = {theme:ROOT/'assets'/'themed_arena'/(theme+'.png') for theme in THEMES}
             if not current_ui(canvas):
@@ -90,7 +101,6 @@ class FrontRenderer:
                     pass
             if current_ui(canvas):
                 return
-            fonts = Path(os.environ.get('WINDIR','C:/Windows'))/'Fonts'
             for file,size,labels in (
                 ('georgia.ttf',80,('CHECKMATE',)),
                 ('georgia.ttf',64,('CHECKMATE',)),
@@ -101,12 +111,8 @@ class FrontRenderer:
                                   'CHAPTER CHECKPOINTS ARE SAVED AT THE START OF EACH CHAPTER',
                                   'MOVE  ARROWS     ATTACK  LEFT CTRL     PARRY  LEFT ALT',
                                   'UPGRADE  1 / 2 / 3     DISPLAY  F11     TITLE  ESC',
-                                  'TUK GAME ENGINEERING',
-                                  'GAME DESIGN AND PRODUCTION  /  CHECKMATE PROJECT',
-                                  'IMPLEMENTATION AND TESTING  /  PROJECT WITH CODEX',
-                                  'ART  /  PROJECT DIRECTION AND AI-ASSISTED ILLUSTRATION',
-                                  'AUDIO  /  ORIGINAL PROJECT COMPOSITION AND SYNTHESIS',
-                                  'RUNTIME  /  PYTHON, PICO2D, SDL2 AND SDL_MIXER')),
+                                  'TUK GAME ENGINEERING',*(label for label,_,_ in CREDIT_LINES))),
+                (self.credit_font,CREDIT_NAME_SIZE,(CREDIT_NAME,)),
             ):
                 font = canvas.load_font(str(fonts/file),size)
                 try:
@@ -222,12 +228,9 @@ class FrontRenderer:
                     self.small(f'FINISH TICK {ending.tick}   /   ATTACK LEVEL {ending.attack_level}',720,364)
             else:
                 self.title('CREDITS',720,636,48)
-                for i,label in enumerate(('GAME DESIGN AND PRODUCTION  /  CHECKMATE PROJECT',
-                                          'IMPLEMENTATION AND TESTING  /  PROJECT WITH CODEX',
-                                          'ART  /  PROJECT DIRECTION AND AI-ASSISTED ILLUSTRATION',
-                                          'AUDIO  /  ORIGINAL PROJECT COMPOSITION AND SYNTHESIS',
-                                          'RUNTIME  /  PYTHON, PICO2D, SDL2 AND SDL_MIXER')):
-                    self.title(label,720,552-i*49,22)
+                self.title(CREDIT_NAME,720,503,CREDIT_NAME_SIZE)
+                for label,y,_ in CREDIT_LINES:
+                    self.title(label,720,y,22)
             for i,item in enumerate(items):
                 self.button(item,selection==i)
         if notice:
@@ -284,16 +287,9 @@ class FrontRenderer:
                                720,383,size=20,color=PALE)
             else:
                 theme.text('CREDITS',720,631,size=54,display=True)
-                for i,(role,credit) in enumerate((
-                    ('GAME DESIGN & PRODUCTION','CHECKMATE Project · TUK Game Engineering'),
-                    ('IMPLEMENTATION & TESTING','CHECKMATE Project with Codex'),
-                    ('VISUAL ART','Project direction and AI-assisted illustration'),
-                    ('AUDIO','Original project composition and synthesis'),
-                    ('TYPE & RUNTIME','Cinzel · Source Sans 3 · Python · Pico2D · SDL2'),
-                )):
-                    y = 548-i*49
-                    theme.text(role,720,y,size=19,display=True,color=ROSE)
-                    theme.text(credit,720,y-23,size=19,color=PALE)
+                theme.text(CREDIT_NAME,720,503,size=CREDIT_NAME_SIZE,font_path=self.credit_font)
+                for label,y,heading in CREDIT_LINES:
+                    theme.text(label,720,y,size=19,display=heading,color=ROSE if heading else PALE)
             for i,item in enumerate(items):
                 theme.button(item.rect,item.label,active=i==active)
         if notice:
