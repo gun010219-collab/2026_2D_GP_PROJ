@@ -91,9 +91,11 @@ class ReleaseGame:
                         elif action == 'toggle_fullscreen':
                             self.display.toggle()
                             self.save_settings()
-                    if changed and self.audio is not None:
-                        self.audio.play('ui_select')
-                    break  # A modal/display change cannot activate a menu item in this batch.
+                    if changed:
+                        if self.audio is not None:
+                            self.audio.play('ui_select')
+                        break  # Keep the rest of this batch from reaching the menu.
+                    continue
                 if key == c.SDLK_ESCAPE:
                     return {'main':'exit','chapters':'main','ending':'main','credits':'ending'}[screen]
                 action = keyboard.action(c,event,items,point)
